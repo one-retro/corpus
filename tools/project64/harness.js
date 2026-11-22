@@ -2,8 +2,13 @@
 // { "steps": [ { "at": <frame>, "press": "A START ...", "hold": <frames> },
 //              { "at": <frame>, "shot": "name" },
 //              { "at": <frame>, "dump": [addr, len, "name"] },
-//              { "at": <frame>, "quit": true } ] }
-// A frame is one controller poll. Output goes to the folder plan.out names.
+//              { "at": <frame>, "key": "<hex VK>" },   // e.g. 74 = F5 save state, 76 = F7 load
+//              { "at": <frame>, "require": [addr, value] }, // else the run ends
+//              { "at": <frame>, "setframe": <n> },     // after loading a state
+//              { "at": <frame>, "quit": true } ],
+//   "autopilot": {...}, "trace": {...} }  (Mario Kart 64: see n64/NOTES.md)
+// A frame is one controller poll. Output goes to the folder plan.out names. An F5 also keeps a
+// copy of the state file and of every Controller Pak as state<n>.pj.zip, state<n>.<pak>.mpk.
 var BUTTONS = { A: 0x8000, B: 0x4000, Z: 0x2000, START: 0x1000, DU: 0x0800,
   DD: 0x0400, DL: 0x0200, DR: 0x0100, L: 0x0020, R: 0x0010, CU: 0x0008,
   CD: 0x0004, CL: 0x0002, CR: 0x0001 };
@@ -33,6 +38,19 @@ function shot(name) {
 // The save state Project64 writes (F5): Save\<game folder>\<name>.pj.zip. Each one is copied to the
 // output folder as state<poll>.pj.zip 30 polls after F5, so a later save does not replace it.
 var keepAt = 0;
+var keptPak = {};
+function snapPaks() { // every .mpk under Save\, read now (F5 is about to be sent)
+  keptPak = {};
+  try {
+    var root = pj64.installDirectory + "Save\\";
+    fs.readdir(root).forEach(function (d) {
+      if (!fs.stat(root + d).isDirectory()) return;
+      fs.readdir(root + d).forEach(function (f) { if (/\.mpk$/.test(f)) keptPak[f] = fs.readfile(root + d + "\\" + f); });
+    });
+  } catch (e) { note("pak snapshot failed: " + e); }
+}
+
+var traceRows = [];
 function stateFile() {
   var root = pj64.installDirectory + "Save\\";
   var found = null;
@@ -43,7 +61,21 @@ function stateFile() {
   return found;
 }
 
+// exec fails now and then (sendkey.exe finds no window: exit code 1); try again on the next polls.
+var keyRetry = null;
+function sendKey(k) {
+  try { exec('"' + dir + 'sendkey.exe" ' + k, { hidden: true }); note("key " + k); keyRetry = null; return true; }
+  catch (e) {
+    note("key " + k + " failed: " + e);
+    if (!keyRetry) try { note("windows: " + exec('"' + dir + 'sendkey.exe" list', { hidden: true })); } catch (e2) { note("list failed: " + e2); } keyRetry = keyRetry && keyRetry.k == k ? { k: k, n: keyRetry.n + 1 } : { k: k, n: 1 }; return false; }
+}
+
 function run(step) {
+  if (step.require) { // [addr, value]: a word in RAM must hold this, or the try ends here (not a "quit")
+    var got = mem.u32[step.require[0]];
+    if (got != step.require[1]) { note("require " + step.require[0].hex() + " == " + step.require[1] + " failed: " + got + ": quit"); pj64.close(); return; }
+    note("require ok");
+  }
   if (step.press) {
     var b = 0, x = 0, y = 0;
     step.press.split(" ").forEach(function (k) {
@@ -61,13 +93,11 @@ function run(step) {
     note("dump " + step.dump[2]);
   }
   if (step.key) { // a key to Project64's window (sendkey.exe, hex virtual key): 74 = F5 save state, 76 = F7 load
-    exec('"' + dir + 'sendkey.exe" ' + step.key, { hidden: true });
-    note("key " + step.key);
-    if (step.key == "74") keepAt = frame + 30;
+    if (step.key == "74") snapPaks(); if (sendKey(step.key) && step.key == "74") keepAt = frame + 30;
   }
   if (step.setframe) { // after loading a state saved at that poll: carry on from there
     frame = step.setframe; held = [];
-    if (plan.autopilot) { plan.autopilot.idx = undefined; plan.autopilot.lastx = undefined; plan.autopilot.going = false; plan.autopilot.rev = 0; }
+    if (plan.autopilot) { plan.autopilot.idx = undefined; plan.autopilot.lastx = undefined; plan.autopilot.going = false; plan.autopilot.px = undefined; plan.autopilot.rev = 0; }
     note("frame set");
   }
   if (step.quit) { note("quit"); pj64.close(); }
@@ -76,9 +106,16 @@ function run(step) {
 events.onpifread(function () {
   frame++;
   if (frame == 1) note("first controller poll");
+  if (keyRetry && keyRetry.n < 6 && frame % 5 == 0) { var rk = keyRetry.k; if (sendKey(rk) && rk == "74") keepAt = frame + 30; }
   if (keepAt && frame == keepAt) {
     keepAt = 0;
     try { var sf = stateFile(); fs.writefile(out + "state" + (frame - 30) + ".pj.zip", fs.readfile(sf)); note("kept " + sf); }
+    catch (e) { note("keep failed: " + e); }
+    // The Controller Paks beside it, as they were when F5 was sent, so a resume puts back a
+    // pak that matches the state.
+    try {
+      for (var pf in keptPak) fs.writefile(out + "state" + (frame - 30) + "." + pf, keptPak[pf]);
+    }
     catch (e) { note("keep failed: " + e); }
   }
   plan.steps.forEach(function (s) {
@@ -88,6 +125,14 @@ events.onpifread(function () {
   held = held.filter(function (h) { return h.until > frame; });
   var b = 0, x = 0, y = 0;
   held.forEach(function (h) { b |= h.buttons; if (h.x || h.y) { x = h.x; y = h.y; } });
+  // "trace": {"base", "stride", "count", "every", "from", "until"}: logs x,z of karts 0..count-1.
+  var tr = plan.trace;
+  if (tr && frame >= tr.from && frame < tr.until && frame % tr.every == 0) {
+    var row = [frame];
+    for (var q = 0; q < tr.count; q++) row.push(mem.f32[tr.base + q * tr.stride + 0x14].toFixed(1), mem.f32[tr.base + q * tr.stride + 0x1C].toFixed(1));
+    traceRows.push(row.join(" "));
+    if (traceRows.length % 20 == 0) fs.writefile(out + "trace.txt", traceRows.join("\n") + "\n");
+  }
   var ap = plan.autopilot;
   if (ap && frame >= ap.from && frame < ap.until) {
     // Steer toward a point a few path points ahead; the game state is read from RAM each poll.
@@ -103,14 +148,21 @@ events.onpifread(function () {
     var err = ((want - ap.sign * yaw + ap.offset) % 65536 + 65536 + 32768) % 65536 - 32768;
     x = Math.max(-80, Math.min(80, Math.round(err * ap.gain * ap.steer)));
     y = 0;
-    // Ease off before a bend: compare the heading to the near target with the heading to a far one.
-    var gas = !ap.slowerr || Math.abs(err) < ap.slowerr || (px == 0 && pz == 0);
-    if (ap.far && gas && !(px == 0 && pz == 0)) {
+    // Speed: distance moved since the last poll. Over the limit, let go of the gas (and brake when
+    // well over); the limit is "vcurve" when the far target bends away from the near one by more
+    // than "curv" or the kart points more than "slowerr" off its target, else "vmax".
+    var v = ap.px === undefined ? 0 : Math.sqrt((px - ap.px) * (px - ap.px) + (pz - ap.pz) * (pz - ap.pz));
+    ap.px = px; ap.pz = pz;
+    var limit = ap.vmax || 999, brake = false;
+    if (ap.slowerr && Math.abs(err) > ap.slowerr) limit = Math.min(limit, ap.vcurve);
+    if (ap.far) {
       var f = ap.path[(ap.idx + ap.far) % n];
       var wfar = Math.atan2(f[0] - px, f[1] - pz) * 32768 / Math.PI;
       var bend = ((wfar - want) % 65536 + 65536 + 32768) % 65536 - 32768;
-      if (Math.abs(bend) > ap.curv && frame % 3 != 0) gas = false;
+      if (Math.abs(bend) > ap.curv) limit = Math.min(limit, ap.vcurve);
     }
+    var gas = v < limit || (px == 0 && pz == 0);
+    if (ap.vbrake && v > limit + ap.vbrake) brake = true;
     // Stuck against a wall: back off with the wheel turned the other way, then go on.
     if (ap.stuck) {
       if (ap.lastx === undefined || frame % 20 == 0) {
@@ -121,9 +173,10 @@ events.onpifread(function () {
       }
       if (ap.rev > frame) { gas = false; b |= BUTTONS.B; x = -x; y = -80; }
     }
+    if (brake && !(ap.rev > frame)) b |= BUTTONS.B;
     if (gas)
       ap.buttons.split(" ").forEach(function (k) { if (BUTTONS[k] !== undefined) b |= BUTTONS[k]; });
-    if (ap.log && frame % ap.log == 0) note("ap pos " + px.toFixed(0) + "," + pz.toFixed(0) + " yaw " + yaw + " idx " + ap.idx + " err " + err.toFixed(0) + " x " + x);
+    if (ap.log && frame % ap.log == 0) note("ap pos " + px.toFixed(0) + "," + pz.toFixed(0) + " yaw " + yaw + " idx " + ap.idx + " err " + err.toFixed(0) + " x " + x + " v " + v.toFixed(1) + " lim " + limit);
     held.push({ until: frame + 1, buttons: 0, x: 0, y: 0 }); // make the write below happen
   }
   // Walk the PIF commands to find controller 1's read and write its answer.

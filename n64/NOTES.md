@@ -4,7 +4,8 @@ I picked ten games that cover every N64 save type the libretro cores support: 4 
 EEPROM, 256 Kbit SRAM, 1 Mbit FlashRAM, and a Controller Pak note from a game with no cartridge save.
 I ran them in the two runnable cores, and all 20 (game, core) pairs were filed. Online I found 7 more
 saves: 2 written by standalone mupen64plus and 5 written by the MiSTer core. Later, 4 written by
-Project64 (2026-11-20, see "Project64" below).
+Project64 (2026-11-20, see "Project64" below), and 2 played in Project64 under Wine: Tony Hawk,
+and a Mario Kart 64 ghost.
 
 Both libretro cores write one 296960-byte `.srm` holding a whole console's storage. In every game,
 the cartridge regions of the two cores' files are byte-identical, with one exception: Majora's Mask
@@ -31,7 +32,7 @@ the MiSTer files. EEPROM and Controller Paks are stored in console order everywh
 
 Considered and dropped:
 - **Mario Kart 64.** Its ghost save to the pak needs three clean scripted laps. I timeboxed the
-  driving and gave up.
+  driving here and gave up; it was later played in Project64 with an autopilot (see "Project64").
 - **Diddy Kong Racing.** Entering initials writes nothing; it saves only after a race.
 - **Turok.** It needs a save point in the level.
 - **Dezaemon 3D (Japan).** This is the only 768 Kbit SRAM game, and it does not fit: see "Dezaemon 3D"
@@ -81,7 +82,7 @@ unchanged, on the same frame counts: no per-core variants were needed.
 | --- | --- |
 | mupen64plus (standalone) | Not runnable here. 2 downloaded: Banjo-Tooie (USA), Mischief Makers (USA) |
 | n64-mister (MiSTer) | Not runnable here. 7 downloaded (2 are Mario Kart 64 ghosts, below): Ocarina of Time (USA), Majora's Mask (USA), Banjo-Kazooie (USA), Donkey Kong 64 (USA), 007 - The World Is Not Enough (USA) (a `.cpk`). 11 played on the owner's MiSTer: see "n64-mister, played on the owner's MiSTer" below |
-| project64 (standalone, Windows) | Runs under Wine (below). 1 played: Tony Hawk's Pro Skater (USA) (Rev 1). 4 downloaded from Project64's own issue tracker: Bomberman 64 - The Second Attack! (USA), Mickey's Speedway USA (USA), Pokemon Stadium 2 (USA), Aidyn Chronicles - The First Mage (USA) (Rev 1). See "Project64" below |
+| project64 (standalone, Windows) | Runs under Wine (below). 2 played: Tony Hawk's Pro Skater (USA) (Rev 1), Mario Kart 64 (USA) with a ghost on the pak. 4 downloaded from Project64's own issue tracker: Bomberman 64 - The Second Attack! (USA), Mickey's Speedway USA (USA), Pokemon Stadium 2 (USA), Aidyn Chronicles - The First Mage (USA) (Rev 1). See "Project64" below |
 
 ## The libretro `.srm`
 
@@ -279,7 +280,7 @@ explains it:
   05 1A 5F 13 ... 01 FF 66 25 99 CD`, also found in the MiSTer TWINE `.cpk`. So a pak with no notes
   (Bomberman's) is still a 32768-byte file. Writes are 32-byte blocks in place.
 
-### Played in Project64 (2026-11-20)
+### Played in Project64 (2026-11-20 and 21)
 
 The owner keeps Project64 4.0.0.6807-777fbdf (Win32 dev build) under Wine 11.21 in
 `~/Wine/project64` (its README there has the setup: interpreter core for the test games, the
@@ -299,25 +300,45 @@ PIF reads from a plan, takes framebuffer screenshots and closes the emulator;
     formats as `81 01 02 ... 1F`, and the ID block (0x20-0xFF).
   - It is also byte-identical to pak 2 of the owner's OpenEmu fixture `Mario Kart 64 (U) [!].mpk`
     (`~/Wine/project64/fixtures/mupen/`), which holds the same TH-AA save.
-- **Mario Kart 64 (USA), a ghost: not done.** Saving a ghost needs a Time Trials race finished
-  under 3:53, so the harness was given an autopilot (`"autopilot"` in the plan): each poll it reads
-  player 1's position and heading from RAM (struct at 0x800F6990: x float +0x14, z +0x1C, yaw s16
-  +0x2E) and steers at a point a few places ahead on Luigi Raceway's path from the mk64 decomp
-  (`d_course_luigi_raceway_track_path`, 631 points, taken one in four), easing off before bends
-  and reversing (B and stick down) off walls. It drives the first straight, but at the first
-  hairpin it hits the outer wall, and from there it went back and forth between the wall and
-  reversing until time ran out. Not pursued further.
-  - Wine crashes Project64 every minute or two of play, so a long run rarely ends. For that,
-    `{"at": n, "key": "74"}` makes the harness press F5 (save state) through
-    `tools/project64/sendkey/` (a 2.5 KB Win32 program that posts a key to Project64's window;
-    the script API has no save state call, but it has `exec`), and keeps a copy of each state.
-    `tools/project64/drive-retry.sh` then resumes a crashed run from the last state saved before
-    the crash (F7, and the plan from that poll on). States saved during the race reloaded
-    cleanly. One saved at the race's start (during the countdown) crashed within about 30 polls in
-    all 12 tries.
+- **Mario Kart 64 (USA), a ghost (2026-11-21)**: 1P Time Trials, Mario, Luigi Raceway, 2'31"16
+  (49"42, 51"18, 50"51), and the ghost saved to file 1 of a new MARIOKART64 note. Filed:
+  `MARIOKART64_Cont_1.mpk` 32768 and `MARIOKART64.eep` 448 (57 blocks, as far as the game wrote).
+  Three plans in `scripts/n64/`: `Mario Kart 64.project64.json` (boot to the finish),
+  `.ghost.project64.json` (from a state on lap 3: SAVE GHOST) and `.data.project64.json` (the
+  proof: a fresh boot with only the two files, T.TRIALS > DATA, where Luigi Raceway has the GHOST
+  tag).
+  - **The autopilot** (`"autopilot"` in the plan). Each poll the harness reads player 1's position
+    and heading (struct at 0x800F6990, stride 0xDD8 for the 8 karts: x float +0x14, z +0x1C, yaw
+    s16 +0x2E), steers toward a point a few places ahead on a path, and holds A while under a
+    speed limit that drops before bends (speed is the distance moved since the last poll).
+    - The yaw is mirrored against atan2 of the world axes (`"sign": -1, "steer": -1`). Steering
+      with the decomp's sign put the kart into the first hairpin's outer wall every time.
+    - The path is CPU kart 1's racing line, traced (`"trace"`) every 10 polls through a lap of a
+      Grand Prix run (176 points, in the plan). It replaced the first attempt's path, the decomp's
+      center line (`d_course_luigi_raceway_track_path`).
+    - A kart pinned to a wall is reversed (B, stick down), but only once it has moved: the grid
+      start counted as stuck.
+  - **Menus.** Their timing varies from boot to boot, and some runs landed in a Grand Prix.
+    gModeSelection (0x800DC53C, 1 = Time Trials, 0 = Grand Prix, found by diffing RAM dumps of
+    the two) is checked by `{"at": n, "require": [addr, value]}`, which ends a wrong run at once.
+  - **Crashes.** Wine crashes Project64 every minute or two of play. `{"at": n, "key": "74"}`
+    presses F5 (save state) through `tools/project64/sendkey/` (a 2.5 KB Win32 program that posts
+    a key to Project64's window; the script API has no save state call, but it has `exec`), and
+    the harness keeps a copy of each state and of every `.mpk` as it was when F5 was sent.
+    `tools/project64/drive-retry.sh` resumes a crashed run from the last state kept before the
+    crash (F7, and the plan from that poll on), with its paks put back.
+    - States saved during the race reload cleanly. Two never did, in any try: one at the race's
+      start (the countdown) and one on the results screen. Both crashed within 30 to 200 polls.
+      So the ghost plan starts from lap 3 (poll 6700) and finishes the race live.
+  - **The save.** On the post-race menu (RETRY, COURSE CHANGE, DRIVER CHANGE, QUIT, REPLAY, SAVE
+    GHOST), SAVE GHOST with no note on the pak shows "CREATING MARIO KART 64 GAME DATA" for about
+    2500 polls. That is the 121-page note NKTJ "01" MARIOKART64, written on the pak Project64 had
+    just formatted. It looks hung, but pak transfers are PIF reads too, so the harness's poll count
+    races ahead. Then "SELECT THE FILE YOU WANT TO SAVE" (1 and 2, NO DATA), A on file 1, and
+    "SAVING GHOST DATA". The ghost fills pages 5 to 18 of the note (14 pages); the rest of the
+    121 stay zero.
   - The menu presses are timed in polls, and the timing changes with what is in `Save/`: with an
-    empty folder the title screen comes one screen earlier, and the same plan started a Grand
-    Prix. Check the race start's screenshot (a Time Trials start shows the time and no position).
+    empty folder the title screen comes one screen earlier (hence the `require`).
 
 Not filed: the `.sra` in [#2092](https://github.com/project64/project64/issues/2092) is a 1080
 Snowboarding save attached to compare with the Wii VC, from another emulator. The GameFAQs Smash

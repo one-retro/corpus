@@ -1,0 +1,30 @@
+{
+  "method": "played",
+  "system": "n64",
+  "core": "project64",
+  "core_name": "Project64",
+  "core_version": "4.0.0.6807-777fbdf (Win32 dev build)",
+  "frontend": "Project64 under Wine 11.21 (Wine Devel.app) on macOS, input from a JavaScript harness (tools/project64/harness.js) that answers controller 1's PIF reads; save states through tools/project64/sendkey",
+  "rom": {
+    "name": "Mario Kart 64 (USA).z64",
+    "sha1": "579c48e211ae952530ffc8738709f078d5dd215e",
+    "size": 12582912
+  },
+  "script": "scripts/n64/Mario Kart 64.project64.json",
+  "ghost_script": "scripts/n64/Mario Kart 64.ghost.project64.json",
+  "proof_script": "scripts/n64/Mario Kart 64.data.project64.json",
+  "options": "CPU core: interpreter (Config/Project64.rdb); Unique Game Dir on (default); Controller Pak in port 1 (default)",
+  "save_dir": "Save/MARIOKART64-E3880AD6EFE62E32297BA6034F1A1EFA/",
+  "files": {
+    "MARIOKART64_Cont_1.mpk": {
+      "size": 32768,
+      "sha1": "5262f3f1fa9a59b0a7f02dc25e5e1e202cdcd86a"
+    },
+    "MARIOKART64.eep": {
+      "size": 448,
+      "sha1": "816905d644839e3eb6730178676e7a8c229c0571"
+    }
+  },
+  "created": "2026-11-21",
+  "note": "1P Time Trials, 150cc, Mario, Luigi Raceway, 2'31\"16 (49\"42, 51\"18, 50\"51), driven by the harness's autopilot along a racing line traced from CPU kart 1 in a Grand Prix run. From an empty Save/ (no pak file): the race plan from boot, resumed after Wine crashes from F5 states it saved; then the ghost plan from the state saved on lap 3 (poll 6700): SAVE GHOST, 'CREATING MARIO KART 64 GAME DATA' (note NKTJ '01' MARIOKART64, 121 pages, created by the game on Project64's freshly formatted pak), file 1, 'SAVING GHOST DATA'. That run crashed once after the save and was stopped; the files are the ones on disk then, the same pak as the one kept with the F5 state of poll 10300, back on the post-race menu. proof.png: a fresh boot with only these two files, 1P GAME > T.TRIALS > DATA, where Luigi Raceway carries the GHOST tag (the data plan, shot d1400). The EEPROM stops at 448 bytes because Project64 writes an EEPROM file only as far as the game has written it (see n64/NOTES.md)."
+}
