@@ -6,6 +6,9 @@ ifeq ($(shell uname -s),Darwin)
 LDLIBS += -framework OpenGL
 else
 LDLIBS += -ldl
+# glibc declares strdup and friends only past strict C11, and an undeclared
+# strdup returns a truncated pointer: every run crashed (tools/compat/README.md).
+CFLAGS := $(subst -std=c11,-std=gnu11,$(CFLAGS))
 endif
 
 BIN := retro-run
