@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """ps2-save.py CORE ROM SCRIPT [--options FILE] [--dry] [--name NAME] [--note TEXT]
-               [--start-from ENTRY_DIR] [--device ID]
+               [--start-from ENTRY_DIR] [--device ID] [--savestate]
 
 tools/make-save.py, specialised for PS2. The differences:
 
@@ -18,6 +18,8 @@ tools/make-save.py, specialised for PS2. The differences:
   and with -DPLUTOSVG for libplutosvg.0).
 * --start-from copies an earlier entry's card files in first (a card that
   already holds another game's save).
+* --savestate saves a state when the script ends and files it as make-save.py
+  --savestate does: RetroArch's <ROM stem>.state, listed under "states".
 
 Filed: everything in saves/; under system/: memcards/** and bios/*.nvm, *.mec
 (console NVRAM, like Dolphin's SRAM.raw); under home/: Play! vfs/mc0/** and
@@ -34,6 +36,13 @@ import shutil
 import subprocess
 import sys
 import tempfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import rastate  # noqa: E402,F401  (make-save's file_state uses it)
+import importlib.util  # noqa: E402
+_spec = importlib.util.spec_from_file_location("make_save", os.path.join(os.path.dirname(os.path.abspath(__file__)), "make-save.py"))
+make_save = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(make_save)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 TOOLS = os.path.join(ROOT, "tools")
@@ -148,6 +157,8 @@ def main():
     ap.add_argument("--start-from", help="an entry directory whose card files are copied in first")
     ap.add_argument("--timeout", type=int, default=3600)
     ap.add_argument("--pace", type=float, help="frames per wall-clock second (retro-run --pace)")
+    ap.add_argument("--savestate", action="store_true",
+                    help="save a state when the script ends and file it as RetroArch's <stem>.state")
     a = ap.parse_args()
 
     rom = os.path.abspath(a.rom)
@@ -171,8 +182,14 @@ def main():
     before = {rel: sha1(os.path.join(work, rel)) for rel in walk(work)}
 
     info_path = os.path.join(work, "info.json")
+    run_script, core_state = script, None
+    if a.savestate:
+        core_state = os.path.join(work, "core.state")
+        run_script = os.path.join(work, "run.txt")
+        with open(run_script, "w") as f:
+            f.write(f"include {script}\nsavestate {core_state}\n")
     cmd = [exe, "--core", core, "--rom", rom, "--savedir", saves, "--sysdir", system,
-           "--shots", shots, "--script", script, "--info", info_path, "--quiet"]
+           "--shots", shots, "--script", run_script, "--info", info_path, "--quiet"]
     if a.options:
         cmd += ["--options", os.path.abspath(a.options)]
     if a.device:
@@ -203,6 +220,8 @@ def main():
     game = a.name or os.path.splitext(os.path.basename(rom))[0]
     data = [f for f in filed if not f.endswith((".nvm", ".mec"))]
     ok = rc == 0 and any(f not in blanks for f in data)
+    if a.savestate:
+        ok = ok and os.path.exists(core_state) and os.path.getsize(core_state) > 0
     status = {"system": "ps2", "core": a.core, "game": game, "rc": rc, "seconds": secs,
               "frames": info.get("frames"), "files": filed, "blank": blanks, "not_filed": other,
               "work": work, "ok": bool(ok),
@@ -227,6 +246,10 @@ def main():
             shutil.copy2(os.path.join(work, f), os.path.join(dest, f))
         if proof and os.path.exists(proof):
             shutil.copy2(proof, os.path.join(dest, "proof.png"))
+        states = {}
+        if a.savestate:
+            name, rec = make_save.file_state(core_state, dest, game, info.get("frames"))
+            states[name] = rec
         prov = {
             "method": "played",
             "system": "ps2",
@@ -250,6 +273,7 @@ def main():
             "started_from": os.path.relpath(os.path.abspath(a.start_from), ROOT) if a.start_from else None,
             "files": {f: {"size": os.path.getsize(os.path.join(dest, f)), "sha1": sha1(os.path.join(dest, f))}
                       for f in filed},
+            **({"states": states} if states else {}),
             "also_written_not_filed": other or None,
             "created": datetime.date.today().isoformat(),
             "note": a.note or None,

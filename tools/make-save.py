@@ -4,6 +4,7 @@
     make-save.py SYSTEM CORE ROM SCRIPT [--options FILE] [--keep-sysdir]
                  [--bios FILE ...] [--dry] [--note TEXT] [--home]
                  [--subsystem ID --slot FILE ...] [--rom-source URL]
+                 [--savestate]
 
 SYSTEM and CORE are registry slugs. ROM is a path (tools/rom.py get prints one).
 SCRIPT is a retro-run script, normally scripts/SYSTEM/<game>.txt; its last
@@ -27,6 +28,11 @@ not, appends one line to .cache/status.jsonl.
 --subsystem loads ROM and the --slot files through retro_load_game_special, as
 RetroArch loads a subsystem (Sufami Turbo); saves are named after each slot.
 
+--savestate also saves a state when the script ends, and files it as
+RetroArch would: <ROM stem>.state (slot 0), RetroArch's container, compressed
+(tools/rastate.py). provenance's "states" lists it apart from "files", with the
+frame it was taken at and the core's own bytes inside it.
+
 --dry runs and reports without filing anything, for developing a script.
 """
 
@@ -39,6 +45,9 @@ import shutil
 import subprocess
 import sys
 import tempfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import rastate  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 TOOLS = os.path.join(ROOT, "tools")
@@ -130,6 +139,30 @@ def walk(d):
                 yield os.path.relpath(p, d)
 
 
+STATE_FORMAT = ("RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed "
+                "(savestate_file_compression default), slot 0, no thumbnail (arm64 default); "
+                "tools/rastate.py")
+
+
+def game_stem(rom, a):
+    """The name RetroArch gives the content's states: the ROM's (first slot's) stem."""
+    return os.path.splitext(os.path.basename(rom))[0]
+
+
+def file_state(core_state, dest, stem, frames):
+    """Write RetroArch's <stem>.state for a core state into dest; its provenance record."""
+    raw = open(core_state, "rb").read()
+    name = stem + ".state"
+    out = os.path.join(dest, name)
+    with open(out, "wb") as f:
+        f.write(rastate.wrap(raw))
+    return name, {
+        "size": os.path.getsize(out), "sha1": sha1(out),
+        "slot": 0, "frame": frames, "format": STATE_FORMAT,
+        "core_state": {"size": len(raw), "sha1": hashlib.sha1(raw).hexdigest()},
+    }
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("system")
@@ -154,6 +187,8 @@ def main():
     ap.add_argument("--accelerometer", action="store_true",
                     help="offer the core an accelerometer (sensor interface), driven by the script's `tilt`")
     ap.add_argument("--rom-source", help="URL a freely distributed homebrew ROM came from")
+    ap.add_argument("--savestate", action="store_true",
+                    help="save a state when the script ends and file it as RetroArch's <stem>.state")
     a = ap.parse_args()
 
     rom = os.path.abspath(a.rom)
@@ -185,8 +220,15 @@ def main():
         link(b, os.path.join(system, os.path.basename(b)))
 
     info_path = os.path.join(work, "info.json")
+    run_script, core_state = script, None
+    if a.savestate:
+        # The script as it is, then a state at the frame it ends on.
+        core_state = os.path.join(work, "core.state")
+        run_script = os.path.join(work, "run.txt")
+        with open(run_script, "w") as f:
+            f.write(f"include {script}\nsavestate {core_state}\n")
     cmd = [exe, "--core", core, "--rom", rom, "--savedir", saves, "--sysdir", system,
-           "--shots", shots, "--script", script, "--info", info_path, "--quiet"]
+           "--shots", shots, "--script", run_script, "--info", info_path, "--quiet"]
     if a.options:
         cmd += ["--options", os.path.abspath(a.options)]
     if a.no_hw:
@@ -218,7 +260,8 @@ def main():
     home_new = sorted(walk(home)) if a.home else []
     # Anything else in the work directory was written by the core into its cwd.
     ours = tuple(d + os.sep for d in ("saves", "system", "shots", "home"))
-    cwd_new = sorted(f for f in walk(work) if not f.startswith(ours) and f != "info.json")
+    cwd_new = sorted(f for f in walk(work) if not f.startswith(ours)
+                     and f not in ("info.json", "run.txt", "core.state"))
     blanks = [f for f in written if blank(os.path.join(saves, f))]
     extra = [os.path.join("cwd", f) for f in cwd_new] + [os.path.join("home", f) for f in home_new]
     extra_ok = any(not blank(os.path.join(work, f.split(os.sep, 1)[1] if f.startswith("cwd" + os.sep) else f))
@@ -239,6 +282,9 @@ def main():
     clocks = (".rtc", ".smpc")
     data = [f for f in written if not f.lower().endswith(clocks)]
     ok = rc == 0 and ((data and any(f not in blanks for f in data)) or extra_ok)
+    if a.savestate:
+        status["state"] = os.path.getsize(core_state) if os.path.exists(core_state) else None
+        ok = ok and bool(status["state"])
     status["ok"] = bool(ok)
     if rc != 0:
         status["error"] = err.strip().splitlines()[-5:]
@@ -268,6 +314,10 @@ def main():
                 os.makedirs(os.path.dirname(target), exist_ok=True)
                 shutil.copy2(os.path.join(src, f), target)
                 filed.append(os.path.join(sub, f))
+        states = {}
+        if a.savestate:
+            name, rec = file_state(core_state, dest, game_stem(rom, a), info.get("frames"))
+            states[name] = rec
         if proof and os.path.exists(proof):
             shutil.copy2(proof, os.path.join(dest, "proof.png"))
         prov = {
@@ -294,6 +344,7 @@ def main():
             "started_from": os.path.relpath(os.path.abspath(a.srm), ROOT) if a.srm else None,
             "files": {f: {"size": os.path.getsize(os.path.join(dest, f)), "sha1": sha1(os.path.join(dest, f))}
                       for f in filed},
+            **({"states": states} if states else {}),
             "created": datetime.date.today().isoformat(),
             "note": a.note or None,
         }

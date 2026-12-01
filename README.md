@@ -9,6 +9,7 @@ corpus/
     <core>/                 registry core slug (cores.json)
       <game>/               the ROM's No-Intro/Redump name, without extension
         <files...>          exactly what the core wrote, named as it named them
+        <stem>.state ...    a save state of the same play, as its emulator names it (see below)
         provenance.json     how this entry was made (see below)
         proof.png           the last screenshot of the run, showing the save
     NOTES.md                the games chosen, a core-by-core table, gaps and surprises
@@ -60,6 +61,34 @@ saves made on the owner's MiSTer for this corpus. `"method": "device-backup"` (o
 how the core was attributed when the folder alone does not say (a Pocket's `common/` folder is
 shared by every core of a platform).
 
+## Save states
+
+An entry can also hold save states: files an emulator writes when the player saves a state,
+kept beside the entry's saves and listed in provenance under `"states"`, never under `"files"`,
+so a reader that wants only saves can ignore them. Each record carries `size` and `sha1`, the
+`slot`, the `format`, and how the state belongs to the same play as the saves.
+
+- **Played under retro-run.** `tools/add-state.py` replays the entry from its provenance (core,
+  ROM, script, options) with `make-save.py --dry --savestate`, which saves a state when the
+  script ends. The state is filed only if the replay wrote every filed file again, byte for
+  byte, after the same number of frames. A file that differs anyway is accepted only when it
+  also differs between two replays: it follows the host clock (`.rtc` sidecars, a PS2 card's
+  timestamps), and the record lists it as `host_clock_files`. The file is
+  `<ROM stem>.state`, which is what RetroArch 1.22.2 writes for slot 0, with its default settings:
+  the core's `retro_serialize` bytes in a `RASTATE` container, compressed with rzip, and no
+  thumbnail on arm64. `tools/rastate.py` writes that format and reads it back, and its docstring
+  gives the layout and the RetroArch sources it comes from. The record also holds the core's own
+  bytes (`core_state`: size, sha1), the frame, and the core version that made the state.
+- **Other emulators.** The state the emulator itself wrote, under its own name
+  (Project64: `Save/<game dir>/<GoodName>.pj.zip`), with what ties it to the filed saves.
+
+```json
+"states": {"Pokemon - Crystal Version (USA, Europe) (Rev 1).state": {
+  "size": 10078, "sha1": "...", "slot": 0, "frame": 8968, "format": "RetroArch 1.22.2 save state: ...",
+  "core_state": {"size": 84226, "sha1": "..."}, "core_version": "v0.5.0-netlink 77f2567",
+  "replayed": "...", "host_clock_files": ["Pokemon - Crystal Version (USA, Europe) (Rev 1).rtc"]}}
+```
+
 ## provenance.json
 
 ```json
@@ -89,7 +118,9 @@ All Python runs with `-I`.
 | `tools/rom.py list SYSTEM [FILTER]` | Games a No-Intro 1G1R set has for a cartridge system. `$ROMS` names the folder of its zips. |
 | `tools/rom.py get SYSTEM "NAME"` | Extracts one into `.cache/roms/SYSTEM/`, prints its path. |
 | `tools/retro-run/retro-run` | The harness. `--help` lists the script commands. `retro-run-x86_64` is the same for Intel-only cores (Rosetta). |
-| `tools/make-save.py SYSTEM CORE ROM SCRIPT` | Runs a script in a core in a fresh directory and files what it saved, with provenance and proof. `--dry` to develop a script without filing. Also files what the core wrote into its working directory (`cwd/`), its system directory with `--keep-sysdir` (`system/`), or its own HOME with `--home` (`home/`); `--subsystem ID --slot FILE` loads a subsystem (Sufami Turbo); `--rom-source URL` records a homebrew ROM's origin; `--accelerometer` offers the core an accelerometer through the libretro sensor interface (MBC7 tilt, see `gbc/NOTES.md`), which the script's `tilt` drives and provenance records. |
+| `tools/make-save.py SYSTEM CORE ROM SCRIPT` | Runs a script in a core in a fresh directory and files what it saved, with provenance and proof. `--dry` to develop a script without filing. Also files what the core wrote into its working directory (`cwd/`), its system directory with `--keep-sysdir` (`system/`), or its own HOME with `--home` (`home/`); `--subsystem ID --slot FILE` loads a subsystem (Sufami Turbo); `--rom-source URL` records a homebrew ROM's origin; `--accelerometer` offers the core an accelerometer through the libretro sensor interface (MBC7 tilt, see `gbc/NOTES.md`), which the script's `tilt` drives and provenance records; `--savestate` also files RetroArch's `<stem>.state` from the frame the script ends on. |
+| `tools/add-state.py [ENTRY\|SYSTEM\|SYSTEM/CORE ...] [-j N]` | Adds a RetroArch save state to entries played under retro-run (make-save or ps2-save), by replaying them and checking the replay against the filed saves (see "Save states"). Finds ROMs in the 1G1R set and an index of `$ROM_LIBRARY`. |
+| `tools/rastate.py wrap\|unwrap\|info` | RetroArch's `.state` file from a core's state, and back. |
 | `tools/ps2-save.py CORE ROM SCRIPT` | make-save for PS2: a real system directory and HOME per run, filing the memory cards the cores keep there (`ps2/NOTES.md`). |
 | `tools/gamefaqs/*.py` | Converters from save-device and emulator formats (DexDrive, Max Drive, CodeBreaker, SharkPort, GameShark, Action Replay, Wii VC, ...) to what each core loads; `summary.py` writes `GAMEFAQS.md`. |
 | `tools/retro-run/crop.py` | `crop` magnifies part of a frame, `tile` puts many frames on one sheet. |
