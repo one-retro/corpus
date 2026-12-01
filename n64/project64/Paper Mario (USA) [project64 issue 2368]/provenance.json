@@ -1,0 +1,29 @@
+{
+  "method": "downloaded",
+  "system": "n64",
+  "core": "project64",
+  "url": "https://github.com/project64/project64/files/11829340/Paper.Mario.U.pj1.zip",
+  "source_page": "https://github.com/project64/project64/issues/2368",
+  "source": "GitHub (project64/project64 issue #2368)",
+  "author": "tcvduc",
+  "posted": "2023-06-22",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "When the small yellow star teaches the double jump; pressing A stops video output.",
+  "in_corpus": true,
+  "archive": {
+    "Paper.Mario.U.pj1.zip": {
+      "size": 1296727,
+      "sha1": "739348d450e7a2d67915167aad19a5981a813bef"
+    }
+  },
+  "files": {},
+  "states": {
+    "Paper Mario (U).pj1.zip": {
+      "size": 1296727,
+      "sha1": "739348d450e7a2d67915167aad19a5981a813bef",
+      "format": "Project64 save state: a zip holding <GoodName>.pj[N] (machine state, starts with the SaveID) and <GoodName>.dat; Save/<game dir>/<GoodName>.pj[N].zip"
+    }
+  },
+  "note": "The downloaded .pj*.zip is Project64's native zipped state (.pj + .dat inside), not a re-archive."
+}

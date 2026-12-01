@@ -1,0 +1,46 @@
+{
+  "method": "downloaded",
+  "system": "psp",
+  "core": "ppsspp@ppsspp",
+  "url": "https://github.com/hrydgard/ppsspp/files/5182829/Ys_I.II_Chronicle_savestate.zip",
+  "source_page": "https://github.com/hrydgard/ppsspp/issues/13395",
+  "source": "GitHub (hrydgard/ppsspp issue #13395)",
+  "author": "nassau-tk",
+  "posted": "2020-09-07",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "State that broke across dev builds; zip also has the .undo.ppst and screenshots.",
+  "in_corpus": false,
+  "archive": {
+    "Ys_I.II_Chronicle_savestate.zip": {
+      "size": 23830765,
+      "sha1": "db75b0474dcc3c400cdee3faf0563b7da9fffaee"
+    }
+  },
+  "files": {},
+  "states": {
+    "ULJM05474_1.01_0.ppst": {
+      "size": 14089230,
+      "sha1": "572bdbaa7e91334ef270610d5e4ed3e65fc1d0c8",
+      "format": "PPSSPP save state (.ppst, compressed), <game id>_<version>_<slot>.ppst; .jpg thumbnail and .undo.ppst beside it",
+      "emulator_version": "v1.10.3-543..593 dev builds (see issue)",
+      "header_check": "OK: PPSSPP state header (u32 5, compressed flag)"
+    },
+    "ULJM05474_1.01_0.jpg": {
+      "size": 811011,
+      "sha1": "cc794c2e2375512b6a39430c3ce9afd0627d7880",
+      "format": "PPSSPP save state (.ppst, compressed), <game id>_<version>_<slot>.ppst; .jpg thumbnail and .undo.ppst beside it"
+    },
+    "ULJM05474_1.01_0.undo.ppst": {
+      "size": 13900643,
+      "sha1": "2b2d6627f9d4bf437cb3306730eef48804bb6ef3",
+      "format": "PPSSPP save state (.ppst, compressed), <game id>_<version>_<slot>.ppst; .jpg thumbnail and .undo.ppst beside it"
+    },
+    "ULJM05474_1.01_0.undo.jpg": {
+      "size": 809817,
+      "sha1": "17e3c1f489be2893ca4b814e6a3ffd529d26af65",
+      "format": "PPSSPP save state (.ppst, compressed), <game id>_<version>_<slot>.ppst; .jpg thumbnail and .undo.ppst beside it"
+    }
+  },
+  "note": "Not in corpus. Poster says the .undo is the 'master' state and this one was overwritten; which build wrote each is ambiguous."
+}

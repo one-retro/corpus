@@ -1,0 +1,36 @@
+{
+  "method": "downloaded",
+  "system": "gbc",
+  "core": "mgba@mgba",
+  "url": "https://github.com/mgba-emu/mgba/files/1156730/warioland.2.savefile.and.savestate.zip",
+  "source_page": "https://github.com/mgba-emu/mgba/issues/815",
+  "source": "GitHub (mgba-emu/mgba issue #815)",
+  "author": "anden11",
+  "posted": "2017-07-18",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "State that loads glitched unless the game's save is loaded first; zip also holds the .sav.",
+  "in_corpus": true,
+  "archive": {
+    "warioland.2.savefile.and.savestate.zip": {
+      "size": 9375,
+      "sha1": "48360948615a8a06e20d4ed577c69776668f90bd"
+    }
+  },
+  "files": {
+    "Warioland 2 (U) [C][b2].sav": {
+      "size": 32768,
+      "sha1": "f35775dfba663b4c974332a704d117d947e69438"
+    }
+  },
+  "states": {
+    "Warioland 2 (U) [C][b2].ss1": {
+      "size": 50176,
+      "sha1": "144961016f0feaedd21ee0106972283dbf82d9b5",
+      "format": "mGBA save state (.ssN): a PNG screenshot carrying the state in its gbAs/gbAx chunks, or a raw state",
+      "emulator_version": "0.6.0 (Ubuntu xenial build, f4c4be7b)",
+      "header_check": "Raw mGBA GB state (no PNG): starts 01004000"
+    }
+  },
+  "note": "ROM named '[C][b2]' (a GoodTools bad dump)."
+}

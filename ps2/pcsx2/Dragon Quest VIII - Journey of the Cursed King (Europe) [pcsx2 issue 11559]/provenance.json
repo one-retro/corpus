@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "ps2",
+  "core": "pcsx2",
+  "url": "https://github.com/user-attachments/files/16231397/SLES-53974.945FBF31.01.p2s.zip",
+  "source_page": "https://github.com/PCSX2/pcsx2/issues/11559",
+  "source": "GitHub (PCSX2/pcsx2 issue #11559)",
+  "author": "Kupo91",
+  "posted": "2024-07-15",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Graphics issue in DQ8.",
+  "in_corpus": false,
+  "archive": {
+    "SLES-53974.945FBF31.01.p2s.zip": {
+      "size": 13535591,
+      "sha1": "2cc82f5e965328b5bd35e0941adb14731e09ff75"
+    }
+  },
+  "files": {},
+  "states": {
+    "SLES-53974 (945FBF31).01.p2s": {
+      "size": 13666406,
+      "sha1": "28d5ca5d72ff5c3f2d470472a8c960fcca825519",
+      "format": "PCSX2 save state (.p2s): a zip of 'PCSX2 Savestate Version.id', eeMemory.bin, ... named <serial> (<crc>).<slot>.p2s",
+      "emulator_version": "v2.0.2",
+      "header_check": "OK: zip with 'PCSX2 Savestate Version.id', eeMemory.bin etc."
+    }
+  },
+  "note": "Not in corpus (no PS2 match)."
+}

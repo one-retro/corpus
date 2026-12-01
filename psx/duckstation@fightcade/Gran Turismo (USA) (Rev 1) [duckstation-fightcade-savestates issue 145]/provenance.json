@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "psx",
+  "core": "duckstation@fightcade",
+  "url": "https://github.com/HeatXD/duckstation-fightcade-savestates/files/11272108/SCUS-94194_1.zip",
+  "source_page": "https://github.com/HeatXD/duckstation-fightcade-savestates/issues/145",
+  "source": "GitHub (HeatXD/duckstation-fightcade-savestates issue #145)",
+  "author": "Combone",
+  "posted": "2023-04-19",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Fightcade start state (needs the cheat file posted alongside).",
+  "in_corpus": true,
+  "archive": {
+    "SCUS-94194_1.zip": {
+      "size": 1537721,
+      "sha1": "f624d50256774361aa23c1f3d66606b0398ba07c"
+    }
+  },
+  "files": {},
+  "states": {
+    "SCUS-94194_1.sav": {
+      "size": 1728627,
+      "sha1": "ebec38f3605d9a081eb3f7f21f30982d964f175d",
+      "format": "DuckStation save state ('DUCC' header), as Fightcade's DuckStation build names it (<serial>_<n>.sav)",
+      "emulator_version": null,
+      "header_check": "OK: 'DUCC' magic (DuckStation state)"
+    }
+  },
+  "note": "Written by Fightcade's DuckStation build (repo rules: SCPH-7000W BIOS, CHD, both pads digital); DuckStation version not stated; header version byte varies (0x39/0x3a/0x3b). Repo has no licence. Corpus match is by title; revision not checked."
+}

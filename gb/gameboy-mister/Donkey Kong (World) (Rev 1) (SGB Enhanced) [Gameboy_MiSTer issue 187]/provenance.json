@@ -1,0 +1,36 @@
+{
+  "method": "downloaded",
+  "system": "gb",
+  "core": "gameboy-mister",
+  "url": "https://github.com/MiSTer-devel/Gameboy_MiSTer/files/7531223/Donkey.Kong.World.Rev.1.SGB.Enhanced.-.savegame.and.savestate.zip",
+  "source_page": "https://github.com/MiSTer-devel/Gameboy_MiSTer/issues/187",
+  "source": "GitHub (MiSTer-devel/Gameboy_MiSTer issue #187)",
+  "author": "Kopert",
+  "posted": "2021-11-13",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Right after defeating the final boss, before the credits cutscene whose music is missing on the core. Zip also holds the .sav.",
+  "in_corpus": true,
+  "archive": {
+    "Donkey.Kong.World.Rev.1.SGB.Enhanced.-.savegame.and.savestate.zip": {
+      "size": 7285,
+      "sha1": "da963777636209167fd1f47f9821236f5726ac1c"
+    }
+  },
+  "files": {
+    "Donkey Kong (World) (Rev 1) (SGB Enhanced).sav": {
+      "size": 8192,
+      "sha1": "df123d3f33e56cbd1b3c2fbee75ced716b65b925"
+    }
+  },
+  "states": {
+    "Donkey Kong (World) (Rev 1) (SGB Enhanced)_1.ss": {
+      "size": 181040,
+      "sha1": "a744793cf4afe7bb9b7e426d9ad0ff2ceeede37f",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": "Gameboy_20211107.rbf",
+      "header_check": "Plausible: u32 counter 6, size word 0xb0ca; no ASCII tag (Gameboy core has none)"
+    }
+  },
+  "note": "URL taken from the issue; verify the files/ id (see url_check)."
+}

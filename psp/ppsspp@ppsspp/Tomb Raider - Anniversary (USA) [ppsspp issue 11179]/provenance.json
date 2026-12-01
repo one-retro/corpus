@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "psp",
+  "core": "ppsspp@ppsspp",
+  "url": "https://github.com/hrydgard/ppsspp/files/2101312/ULUS10253_1.02_2.ppst.zip",
+  "source_page": "https://github.com/hrydgard/ppsspp/issues/11179",
+  "source": "GitHub (hrydgard/ppsspp issue #11179)",
+  "author": "roylaza",
+  "posted": "2018-06-14",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Temple of Khamoon, backward jump to a horizontal bar that Lara misses.",
+  "in_corpus": false,
+  "archive": {
+    "ULUS10253_1.02_2.ppst.zip": {
+      "size": 16263429,
+      "sha1": "3ba414ed36c4047a2bd803527c85fbc2fc6f8549"
+    }
+  },
+  "files": {},
+  "states": {
+    "ULUS10253_1.02_2.ppst": {
+      "size": 19685067,
+      "sha1": "954afc5b48d4a5e915246f36fc38a668088db70e",
+      "format": "PPSSPP save state (.ppst, compressed), <game id>_<version>_<slot>.ppst; .jpg thumbnail and .undo.ppst beside it",
+      "emulator_version": "PPSSPP Gold v1.6.3 (Android)",
+      "header_check": "OK: PPSSPP state header (u32 5, compressed flag)"
+    }
+  },
+  "note": "Not in corpus."
+}

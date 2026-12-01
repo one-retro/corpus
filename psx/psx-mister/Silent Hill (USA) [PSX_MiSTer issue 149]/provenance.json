@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "psx",
+  "core": "psx-mister",
+  "url": "https://github.com/MiSTer-devel/PSX_MiSTer/files/8986849/Silent.Hill_1.zip",
+  "source_page": "https://github.com/MiSTer-devel/PSX_MiSTer/issues/149",
+  "source": "GitHub (MiSTer-devel/PSX_MiSTer issue #149)",
+  "author": "AtomicShroom",
+  "posted": "2022-06-26",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "After defeating Sybil, before the FMV; game hangs on black after it.",
+  "in_corpus": true,
+  "archive": {
+    "Silent.Hill_1.zip": {
+      "size": 1590062,
+      "sha1": "ee2109c43de0e63b8c76aba3c8b64330f7f60f07"
+    }
+  },
+  "files": {},
+  "states": {
+    "Silent Hill_1.ss": {
+      "size": 4194304,
+      "sha1": "9aaccc9d1e0a2d0827c81caa157dff4a1bd1f0fd",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": "PSX_unstable_20220624_14eba5",
+      "header_check": "OK: 4194304 bytes, u32 counter, u32 0x000ffffe words (PSX_MiSTer layout)"
+    }
+  },
+  "note": "BIOS SCPH-7501, redump CHD."
+}

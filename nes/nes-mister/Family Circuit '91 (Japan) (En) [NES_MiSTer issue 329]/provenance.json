@@ -1,0 +1,45 @@
+{
+  "method": "downloaded",
+  "system": "nes",
+  "core": "nes-mister",
+  "url": [
+    "https://github.com/MiSTer-devel/NES_MiSTer/files/9623946/Family.Circuit.91.Japan.En._1.zip",
+    "https://github.com/MiSTer-devel/NES_MiSTer/files/10081649/Family.Circuit.91.Japan.En._2.zip"
+  ],
+  "source_page": "https://github.com/MiSTer-devel/NES_MiSTer/issues/329",
+  "source": "GitHub (MiSTer-devel/NES_MiSTer issue #329)",
+  "author": "wwark",
+  "posted": "2022-09-22",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "State taken during a hang mid-race (game later returns to title). / 'New save state' for the same mid-race hang, posted two months later.",
+  "in_corpus": true,
+  "archive": {
+    "Family.Circuit.91.Japan.En._1.zip": {
+      "size": 185357,
+      "sha1": "1bb7fa94344c12c955e30b2d736601bd67e361a3"
+    },
+    "Family.Circuit.91.Japan.En._2.zip": {
+      "size": 60904,
+      "sha1": "806162246750597c48be35949841d03bb0da49f9"
+    }
+  },
+  "files": {},
+  "states": {
+    "Family Circuit '91 (Japan) (En)_1.ss": {
+      "size": 1327112,
+      "sha1": "c56b26c3fa6d1a80c838fb694f973a5af315f766",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": null,
+      "header_check": "OK: size 1327112 = NES_MiSTer state size; u32 counter 2, u32 0x00051000 words"
+    },
+    "Family Circuit '91 (Japan) (En)_2.ss": {
+      "size": 1327112,
+      "sha1": "ff8518fd89a5c40ba5a58e64cb6c958ecd8f7a3e",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": null,
+      "header_check": "OK: same NES_MiSTer layout as _1"
+    }
+  },
+  "note": null
+}

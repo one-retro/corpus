@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "n64",
+  "core": "mupen64plus",
+  "url": "https://github.com/mupen64plus/mupen64plus-core/files/1391663/Banjo-Tooie.U.zip",
+  "source_page": "https://github.com/mupen64plus/mupen64plus-core/issues/441",
+  "source": "GitHub (mupen64plus/mupen64plus-core issue #441)",
+  "author": "loganmc10",
+  "posted": "2017-10-17",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "At a door; walking back and forth through it eventually freezes.",
+  "in_corpus": true,
+  "archive": {
+    "Banjo-Tooie.U.zip": {
+      "size": 1564929,
+      "sha1": "2928e848dd47703a0cf21d5527500887397b7c85"
+    }
+  },
+  "files": {},
+  "states": {
+    "Banjo-Tooie (U) [!].st0": {
+      "size": 1584455,
+      "sha1": "ea03c154e9e73f314655dfdd89f9b8ba49ae1c2c",
+      "format": "Mupen64Plus save state: gzip of 'M64+SAVE' + version + machine state, <GoodName>.st0-.st9",
+      "emulator_version": null,
+      "header_check": "OK: gzip; inner starts 'M64+SAVE' (Mupen64Plus) v1.1"
+    }
+  },
+  "note": "Reported by a Discord user; posted by loganmc10 (made by him or the user, unclear)."
+}

@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "nds",
+  "core": "melonds@melonds",
+  "url": "https://github.com/Arisotura/melonDS/files/9305274/pokemon.black.savestate.zip",
+  "source_page": "https://github.com/melonDS-emu/melonDS/issues/739",
+  "source": "GitHub (melonDS-emu/melonDS issue #739)",
+  "author": "Dorian-Pascal",
+  "posted": "2022-08-11",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "State from a player whose in-game saving crashes; asks devs to fix it.",
+  "in_corpus": false,
+  "archive": {
+    "pokemon.black.savestate.zip": {
+      "size": 1974045,
+      "sha1": "51b508892e2dd373842e7d4b297b38d8c99b10cf"
+    }
+  },
+  "files": {},
+  "states": {
+    "5585 - Pokemon - Black Version (DSi Enhanced)(USA) (E)(SweeTnDs).ml0": {
+      "size": 7042774,
+      "sha1": "db69a44ca0fd5f36220018abfa9bc89408e80888",
+      "format": "melonDS save state ('MELN' header), <ROM stem>.mlN",
+      "emulator_version": null,
+      "header_check": "OK: 'MELN' v9"
+    }
+  },
+  "note": "Emulator detail: Android port per poster: 'emulate on my phone'. Not in corpus. Poster's emulator may be melonDS Android (a fork), not desktop melonDS; filename suggests a scene-renamed ROM."
+}

@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "psx",
+  "core": "beetle-psx",
+  "url": "https://github.com/libretro/RetroArch/files/2949954/Digimon.World.3.USA.state.auto.zip",
+  "source_page": "https://github.com/libretro/RetroArch/issues/8440",
+  "source": "GitHub (libretro/RetroArch issue #8440)",
+  "author": "HarryTheTurtle",
+  "posted": "2019-03-10",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Auto state from after a shop purchase, to show loading old states reverts the memory card.",
+  "in_corpus": false,
+  "archive": {
+    "Digimon.World.3.USA.state.auto.zip": {
+      "size": 1630556,
+      "sha1": "26b15f394c16952e814026a1b0a656aed41069d4"
+    }
+  },
+  "files": {},
+  "states": {
+    "Digimon World 3 (USA).state.auto": {
+      "size": 16777216,
+      "sha1": "33fa1751a2bf94c49441ff393356f7400a3cc5df",
+      "format": "RetroArch save state: rzip-compressed RASTATE or a bare core state (.state, .stateN, .state.auto)",
+      "emulator_version": null,
+      "header_check": "OK: 'MDFNSVST' (Mednafen/Beetle state inside RetroArch)"
+    }
+  },
+  "note": "Emulator detail: Beetle PSX core, per MDFNSVST header. Not in corpus. RetroArch version and core not stated; Beetle PSX inferred from header."
+}

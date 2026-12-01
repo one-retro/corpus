@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "psp",
+  "core": "ppsspp@ppsspp",
+  "url": "https://github.com/hrydgard/ppsspp/files/7406376/15032_ULUS10512_persona3_vertexcache.ppst.zip",
+  "source_page": "https://github.com/hrydgard/ppsspp/issues/15032",
+  "source": "GitHub (hrydgard/ppsspp issue #15032)",
+  "author": "unknownbrackets",
+  "posted": "2021-10-24",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Developer-made state from the reporter's savedata, Tartarus floor for a vertex-cache texture glitch.",
+  "in_corpus": false,
+  "archive": {
+    "15032_ULUS10512_persona3_vertexcache.ppst.zip": {
+      "size": 6140403,
+      "sha1": "db8c0619988380d8b1a355df3268de224861b359"
+    }
+  },
+  "files": {},
+  "states": {
+    "#15032_ULUS10512_persona3_vertexcache.ppst": {
+      "size": 6146406,
+      "sha1": "e314987757ff77ae54e02aa1312fcc7c736826da",
+      "format": "PPSSPP save state (.ppst, compressed), <game id>_<version>_<slot>.ppst; .jpg thumbnail and .undo.ppst beside it",
+      "emulator_version": "git build, Oct 2021",
+      "header_check": "OK: PPSSPP state header (u32 5, compressed flag)"
+    }
+  },
+  "note": "Not in corpus. Made by a PPSSPP developer."
+}

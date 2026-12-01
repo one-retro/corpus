@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "3ds",
+  "core": "azahar@lime3ds",
+  "url": "https://github.com/Lime3DS/Lime3DS/files/15440928/states.zip",
+  "source_page": "https://github.com/Lime3DS/Lime3DS/issues/211",
+  "source": "GitHub (Lime3DS/Lime3DS issue #211)",
+  "author": "michaljuris",
+  "posted": "2024-05-24",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Chapter 1 'Taking Out The Trash' roof chase where Tony Knuckles stops.",
+  "in_corpus": false,
+  "archive": {
+    "states.zip": {
+      "size": 25261198,
+      "sha1": "091c02547851fa5351e08b172971c0f9ef8c6c2a"
+    }
+  },
+  "files": {},
+  "states": {
+    "00040000000AD600.01.cst": {
+      "size": 25337557,
+      "sha1": "305ac4c0e5f304080fc89c144e1b1266126be02a",
+      "format": "Citra-family save state ('CST\\x1b'), <title id>.<slot>.cst",
+      "emulator_version": "build 2113",
+      "header_check": "OK: 'CST\\x1b' (Citra-family state)"
+    }
+  },
+  "note": "Not in corpus. Issue lives in azahar-emu/azahar now (#211 transferred); 25 MB state."
+}

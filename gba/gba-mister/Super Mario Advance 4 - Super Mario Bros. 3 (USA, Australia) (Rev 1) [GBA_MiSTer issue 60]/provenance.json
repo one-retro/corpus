@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "gba",
+  "core": "gba-mister",
+  "url": "https://github.com/MiSTer-devel/GBA_MiSTer/files/4411042/Super.Mario.Advance.4.-.Super.Mario.Bros.3.USA.Australia.Rev.1.zip",
+  "source_page": "https://github.com/MiSTer-devel/GBA_MiSTer/issues/60",
+  "source": "GitHub (MiSTer-devel/GBA_MiSTer issue #60)",
+  "author": "bootsector",
+  "posted": "2020-03-31",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "World 7 map, where the music sounds 'dragged'.",
+  "in_corpus": true,
+  "archive": {
+    "Super.Mario.Advance.4.-.Super.Mario.Bros.3.USA.Australia.Rev.1.zip": {
+      "size": 63641,
+      "sha1": "1739bd529b65b627d0bddf0c281231961a2c7550"
+    }
+  },
+  "files": {},
+  "states": {
+    "Super Mario Advance 4 - Super Mario Bros. 3 (USA, Australia) (Rev 1).ss": {
+      "size": 396576,
+      "sha1": "dea7c8da87434ad0b970f00cd9c305e4e88a9a49",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": null,
+      "header_check": "OK: GBA_MiSTer layout (counter 1)"
+    }
+  },
+  "note": "Early 2020 core; GBA_MiSTer state format may have changed since."
+}

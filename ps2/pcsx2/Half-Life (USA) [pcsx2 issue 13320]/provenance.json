@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "ps2",
+  "core": "pcsx2",
+  "url": "https://github.com/user-attachments/files/22575410/SLUS-20066.A880AE9B.03.p2s.zip",
+  "source_page": "https://github.com/PCSX2/pcsx2/issues/13320",
+  "source": "GitHub (PCSX2/pcsx2 issue #13320)",
+  "author": "mikesk8",
+  "posted": "2025-09-27",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Gonarch's Lair, where the game cannot be completed.",
+  "in_corpus": false,
+  "archive": {
+    "SLUS-20066.A880AE9B.03.p2s.zip": {
+      "size": 15649564,
+      "sha1": "809101db8cc94e455fbb04f246446ce1109314f5"
+    }
+  },
+  "files": {},
+  "states": {
+    "SLUS-20066 (A880AE9B).03.p2s": {
+      "size": 15718116,
+      "sha1": "24c1fbed30501ac608338fff0eaca5e0a530fe52",
+      "format": "PCSX2 save state (.p2s): a zip of 'PCSX2 Savestate Version.id', eeMemory.bin, ... named <serial> (<crc>).<slot>.p2s",
+      "emulator_version": "2.5.186",
+      "header_check": "OK: zip with 'PCSX2 Savestate Version.id', eeMemory.bin etc."
+    }
+  },
+  "note": "Not in corpus (no PS2 match)."
+}

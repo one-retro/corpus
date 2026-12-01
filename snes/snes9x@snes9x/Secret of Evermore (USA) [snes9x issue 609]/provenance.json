@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "snes",
+  "core": "snes9x@snes9x",
+  "url": "https://github.com/snes9xgit/snes9x/files/3996591/Secret.of.Evermore.U.zip",
+  "source_page": "https://github.com/snes9xgit/snes9x/issues/609",
+  "source": "GitHub (snes9xgit/snes9x issue #609)",
+  "author": "r-bin",
+  "posted": "2019-12-23",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Before the second boss (speedrun strategies), which crashes the emulator.",
+  "in_corpus": true,
+  "archive": {
+    "Secret.of.Evermore.U.zip": {
+      "size": 123413,
+      "sha1": "95555b7f821ae5aa0b5286d0004259747d95c668"
+    }
+  },
+  "files": {},
+  "states": {
+    "Secret of Evermore (U).000": {
+      "size": 125021,
+      "sha1": "c316b2aafcbb3a09e835c29efc51e2e662df56fc",
+      "format": "Snes9x save state: gzip of '#!s9xsnp:' snapshot, <ROM stem>.000-.009",
+      "emulator_version": "1.60 (also tried 1.54/1.53)",
+      "header_check": "OK: gzip; inner '#!s9xsnp:0011'"
+    }
+  },
+  "note": null
+}

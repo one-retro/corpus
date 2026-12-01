@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "psx",
+  "core": "duckstation@fightcade",
+  "url": "https://github.com/HeatXD/duckstation-fightcade-savestates/files/11581222/SCUS-94426.zip",
+  "source_page": "https://github.com/HeatXD/duckstation-fightcade-savestates/issues/424",
+  "source": "GitHub (HeatXD/duckstation-fightcade-savestates issue #424)",
+  "author": "FRDS",
+  "posted": "2023-05-27",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Fightcade start state.",
+  "in_corpus": true,
+  "archive": {
+    "SCUS-94426.zip": {
+      "size": 2177324,
+      "sha1": "f53a9693b441c2ea591c7bac92003b13ad9b9fbb"
+    }
+  },
+  "files": {},
+  "states": {
+    "SCUS-94426.sav": {
+      "size": 2338483,
+      "sha1": "1500e906955bc8cb17d25fcb188fde64b6cafb39",
+      "format": "DuckStation save state ('DUCC' header), as Fightcade's DuckStation build names it (<serial>_<n>.sav)",
+      "emulator_version": null,
+      "header_check": "OK: 'DUCC' magic (DuckStation state)"
+    }
+  },
+  "note": "Written by Fightcade's DuckStation build (repo rules: SCPH-7000W BIOS, CHD, both pads digital); DuckStation version not stated; header version byte varies (0x39/0x3a/0x3b). Repo has no licence. Corpus match is by title; revision not checked."
+}

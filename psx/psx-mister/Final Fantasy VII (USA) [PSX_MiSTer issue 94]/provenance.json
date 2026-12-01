@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "psx",
+  "core": "psx-mister",
+  "url": "https://github.com/MiSTer-devel/PSX_MiSTer/files/8692825/Final.Fantasy.VII.USA.Disc.3._1.ss.zip",
+  "source_page": "https://github.com/MiSTer-devel/PSX_MiSTer/issues/94",
+  "source": "GitHub (MiSTer-devel/PSX_MiSTer issue #94)",
+  "author": "davetansley",
+  "posted": "2022-05-14",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "After killing Emerald Weapon; saving from the menu freezes the core.",
+  "in_corpus": true,
+  "archive": {
+    "Final.Fantasy.VII.USA.Disc.3._1.ss.zip": {
+      "size": 1776107,
+      "sha1": "7e773259b2f8ee55047ae0c299241d9281b5030f"
+    }
+  },
+  "files": {},
+  "states": {
+    "Final Fantasy VII (USA) (Disc 3)_1.ss": {
+      "size": 4194304,
+      "sha1": "25264d2f71c7984bf84d036af2c83eb453f52696",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": "PSX_20220511.rbf",
+      "header_check": "OK: 4194304 bytes, u32 counter, u32 0x000ffffe words (PSX_MiSTer layout)"
+    }
+  },
+  "note": "BIOS 1001, redump CHD."
+}

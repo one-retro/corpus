@@ -1,0 +1,36 @@
+{
+  "method": "downloaded",
+  "system": "nds",
+  "core": "melonds@melonds",
+  "url": "https://github.com/Arisotura/melonDS/files/5081276/Pokemon.-.Edicion.Negra.Spain.EUR.save.and.savestate.zip",
+  "source_page": "https://github.com/melonDS-emu/melonDS/issues/716",
+  "source": "GitHub (melonDS-emu/melonDS issue #716)",
+  "author": "RafaelTrepaUnCarballo",
+  "posted": "2020-08-16",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Victory Road; loading inside a cave shows brown fog. Zip also holds the .sav.",
+  "in_corpus": false,
+  "archive": {
+    "Pokemon.-.Edicion.Negra.Spain.EUR.save.and.savestate.zip": {
+      "size": 1879491,
+      "sha1": "6ae2f61e858b55145494299887e81dcb70a683fc"
+    }
+  },
+  "files": {
+    "Pokemon - Edicion Negra (Spain).sav": {
+      "size": 524288,
+      "sha1": "6ad67e6c2c724898458424af3a0641c8a9142a21"
+    }
+  },
+  "states": {
+    "Pokemon - Edicion Negra (Spain).ml1": {
+      "size": 7042088,
+      "sha1": "21463a2454231200cc5d2951c630bec20941e60c",
+      "format": "melonDS save state ('MELN' header), <ROM stem>.mlN",
+      "emulator_version": null,
+      "header_check": "OK: 'MELN' v6"
+    }
+  },
+  "note": "Not in corpus."
+}

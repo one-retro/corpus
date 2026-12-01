@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "gba",
+  "core": "gba-mister",
+  "url": "https://github.com/user-attachments/files/18078954/savestates.zip",
+  "source_page": "https://github.com/MiSTer-devel/GBA_MiSTer/issues/142",
+  "source": "GitHub (MiSTer-devel/GBA_MiSTer issue #142)",
+  "author": "DarthPidgey",
+  "posted": "2024-12-10",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "State for testing the healing-item sound effect (standard US version). Same zip holds 5 states of leaked debug ROMs (not listed).",
+  "in_corpus": true,
+  "archive": {
+    "savestates.zip": {
+      "size": 90421,
+      "sha1": "04890eceef733ed27022d898cc801f11b9a9a90d"
+    }
+  },
+  "files": {},
+  "states": {
+    "Pokemon Pinball Ruby & Sapphire_1.ss": {
+      "size": 396576,
+      "sha1": "c43f552bffbaefbac820c76ce25d53ccd487c708",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": null,
+      "header_check": "OK: GBA_MiSTer layout (counter 1)"
+    }
+  },
+  "note": "The other 5 states in savestates.zip are for leaked Pokemon debug ROMs; skipped. The upload (savestates.zip) also held five states of leaked Pokemon debug ROMs; only the retail game's state is filed."
+}

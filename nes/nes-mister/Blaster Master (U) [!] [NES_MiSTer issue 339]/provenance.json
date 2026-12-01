@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "nes",
+  "core": "nes-mister",
+  "url": "https://github.com/MiSTer-devel/NES_MiSTer/files/10452300/Blaster.Master.U._2.ss.zip",
+  "source_page": "https://github.com/MiSTer-devel/NES_MiSTer/issues/339",
+  "source": "GitHub (MiSTer-devel/NES_MiSTer issue #339)",
+  "author": "ghost (deleted account)",
+  "posted": "2023-01-19",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "At the level 1 boss, to test the pause 'grenade glitch'. ROM named 'Blaster Master (U) [!].nes'.",
+  "in_corpus": false,
+  "archive": {
+    "Blaster.Master.U._2.ss.zip": {
+      "size": 80239,
+      "sha1": "f717616542cd256b3ebbbc0f80fa5ea48e6013ba"
+    }
+  },
+  "files": {},
+  "states": {
+    "Blaster Master (U) [!]_2.ss": {
+      "size": 1327112,
+      "sha1": "60cb4a79cb3dfc5803d16ae4ae60346045206bbb",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": "NES_MiSTer 221002",
+      "header_check": "OK: NES_MiSTer layout (counter 4)"
+    }
+  },
+  "note": "Not in corpus. Poster account deleted (shows as ghost)."
+}

@@ -1,0 +1,36 @@
+{
+  "method": "downloaded",
+  "system": "n64",
+  "core": "mupen64plus@m64p",
+  "url": "https://github.com/mupen64plus/mupen64plus-core/files/8120476/Jet.Force.Gemini.U.zip",
+  "source_page": "https://github.com/mupen64plus/mupen64plus-core/issues/935",
+  "source": "GitHub (mupen64plus/mupen64plus-core issue #935)",
+  "author": "avengah",
+  "posted": "2022-02-22",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "End of Vela's boss fight, which crashes ('Invalid operation exception in C opcode'). Zip also holds the .fla.",
+  "in_corpus": false,
+  "archive": {
+    "Jet.Force.Gemini.U.zip": {
+      "size": 1814418,
+      "sha1": "632f8e3f6922013bbe825b50062cef5a5d70ef9f"
+    }
+  },
+  "files": {
+    "Jet Force Gemini (U) [!].fla": {
+      "size": 131072,
+      "sha1": "3f602164cd99632b4dd763245d5bc0f95b8cbb14"
+    }
+  },
+  "states": {
+    "Jet Force Gemini (U) [!].st9": {
+      "size": 1830446,
+      "sha1": "dc86a990c1e01d77b8d2a51e09d2509315c01b1a",
+      "format": "Mupen64Plus save state: gzip of 'M64+SAVE' + version + machine state, <GoodName>.st0-.st9",
+      "emulator_version": null,
+      "header_check": "OK: gzip; inner starts 'M64+SAVE' (Mupen64Plus) v1.8"
+    }
+  },
+  "note": "Not in corpus. Frontend m64p with GLideN64 (2022). The .fla was moved to Project64 and back; the state itself is m64p's. The .fla came with the state. The reporter moved the save to Project64 and back, so Project64 may have written the .fla last (n64/NOTES.md, Leads)."
+}

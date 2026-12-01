@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "n64",
+  "core": "mupen64plus",
+  "url": "https://github.com/mupen64plus/mupen64plus-core/files/464925/Mario.Party.USA.Save.State.zip",
+  "source_page": "https://github.com/mupen64plus/mupen64plus-core/issues/178",
+  "source": "GitHub (mupen64plus/mupen64plus-core issue #178)",
+  "author": "loganmc10",
+  "posted": "2016-09-09",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Save state for testing a new_dynarec invalidate_block fix.",
+  "in_corpus": false,
+  "archive": {
+    "Mario.Party.USA.Save.State.zip": {
+      "size": 1085572,
+      "sha1": "a6876f67db05438fde4e4766a16b4153bedd8d27"
+    }
+  },
+  "files": {},
+  "states": {
+    "Mario Party (USA).state": {
+      "size": 16789312,
+      "sha1": "5f108af6e36ad09d627b851a5b71326e2338392b",
+      "format": "Mupen64Plus 'M64+SAVE' state, uncompressed (not what the standalone writes)",
+      "emulator_version": null,
+      "header_check": "Differs: uncompressed 'M64+SAVE' v1.0, 16789312 bytes, named .state"
+    }
+  },
+  "note": "Not in corpus. .state name and no gzip suggest a libretro frontend (mupen64plus-libretro / RetroArch), not standalone; doubtful as standalone."
+}

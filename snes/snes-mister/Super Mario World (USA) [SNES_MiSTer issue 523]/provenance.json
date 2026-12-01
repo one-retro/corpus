@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "snes",
+  "core": "snes-mister",
+  "url": "https://github.com/user-attachments/files/34148682/Super.Mario.World.USA._1.ss.zip",
+  "source_page": "https://github.com/MiSTer-devel/SNES_MiSTer/issues/523",
+  "source": "GitHub (MiSTer-devel/SNES_MiSTer issue #523)",
+  "author": "TheJesusFish",
+  "posted": "2026-10-29",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "State at a Super Mario World message dialog that shows a stray border on the unstable SNES core (not on stable).",
+  "in_corpus": true,
+  "archive": {
+    "Super.Mario.World.USA._1.ss.zip": {
+      "size": 92372,
+      "sha1": "e965015a74ce34120bc06aada8935da3b9b09214"
+    }
+  },
+  "files": {},
+  "states": {
+    "Super Mario World (USA)_1.ss": {
+      "size": 265868,
+      "sha1": "a73b36c9530035d316fd40ad22f9b522cd11fc9b",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": null,
+      "header_check": "OK: 01000000 a1030100 'SNES' (MiSTer SNES state header)"
+    }
+  },
+  "note": "Made on an unstable SNES core build (Oct 2026); exact build not named."
+}

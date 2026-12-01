@@ -1,0 +1,36 @@
+{
+  "method": "downloaded",
+  "system": "psx",
+  "core": "psx-mister",
+  "url": "https://github.com/MiSTer-devel/PSX_MiSTer/files/8790534/Loaded.USA.En.Fr._1.zip",
+  "source_page": "https://github.com/MiSTer-devel/PSX_MiSTer/issues/122",
+  "source": "GitHub (MiSTer-devel/PSX_MiSTer issue #122)",
+  "author": "Count-Duckula-AU",
+  "posted": "2022-05-28",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "End of a level; walk right and save to memory card to reproduce a freeze. Issue also has the .sav (kept).",
+  "in_corpus": true,
+  "archive": {
+    "Loaded.USA.En.Fr._1.zip": {
+      "size": 1450962,
+      "sha1": "4cd0b3cfd3d6633584375274015877c5e0f83ad1"
+    }
+  },
+  "files": {
+    "Loaded (USA) (En,Fr).sav": {
+      "size": 131072,
+      "sha1": "328dcda4260333c967408d9e90939412bab50bf5"
+    }
+  },
+  "states": {
+    "Loaded (USA) (En,Fr)_1.ss": {
+      "size": 4194304,
+      "sha1": "fd4ce36c23fb64f732e167aeb833513cf5680bbd",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": "PSX_DualSDRAM20220527.rbf (Main MiSTer_unstable_20220527_14b06d)",
+      "header_check": "OK: 4194304 bytes, u32 counter, u32 0x000ffffe words (PSX_MiSTer layout)"
+    }
+  },
+  "note": "BIOS 7001; CHD from redump."
+}

@@ -1,0 +1,36 @@
+{
+  "method": "downloaded",
+  "system": "snes",
+  "core": "snes9x@snes9x",
+  "url": "https://github.com/user-attachments/files/27558842/Firemen.The.Europe.En.Fr.De.zip",
+  "source_page": "https://github.com/snes9xgit/snes9x/issues/1050",
+  "source": "GitHub (snes9xgit/snes9x issue #1050)",
+  "author": "ReyVGM",
+  "posted": "2026-05-09",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Before the credits (mode 7 background glitch); zip also has .009 during the credits.",
+  "in_corpus": false,
+  "archive": {
+    "Firemen.The.Europe.En.Fr.De.zip": {
+      "size": 261802,
+      "sha1": "e02a1e87be5b62d3b13389c14341488346b86008"
+    }
+  },
+  "files": {},
+  "states": {
+    "Firemen, The (Europe) (En,Fr,De).008": {
+      "size": 132149,
+      "sha1": "a8171c0f74afdb9c2ef40014988ac8248ce51fe4",
+      "format": "Snes9x save state: gzip of '#!s9xsnp:' snapshot, <ROM stem>.000-.009",
+      "emulator_version": "1.63-1575-121bb37 win32-x64",
+      "header_check": "OK: gzip; inner '#!s9xsnp:0012'"
+    },
+    "Firemen, The (Europe) (En,Fr,De).009": {
+      "size": 134080,
+      "sha1": "e01760f43ad0bfbed32987c685a5f5f9d24a3f43",
+      "format": "Snes9x save state: gzip of '#!s9xsnp:' snapshot, <ROM stem>.000-.009"
+    }
+  },
+  "note": "Not in corpus."
+}

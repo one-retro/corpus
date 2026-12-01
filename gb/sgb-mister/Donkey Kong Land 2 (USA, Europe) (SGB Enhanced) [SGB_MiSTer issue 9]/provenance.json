@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "gb",
+  "core": "sgb-mister",
+  "url": "https://github.com/user-attachments/files/18495823/Donkey.Kong.Land.2.USA.Europe.SGB.Enhanced._1.zip",
+  "source_page": "https://github.com/MiSTer-devel/SGB_MiSTer/issues/9",
+  "source": "GitHub (MiSTer-devel/SGB_MiSTer issue #9)",
+  "author": "svenTeum",
+  "posted": "2025-01-21",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Kong College, where the poster hears audio crackling in SGB2 mode.",
+  "in_corpus": false,
+  "archive": {
+    "Donkey.Kong.Land.2.USA.Europe.SGB.Enhanced._1.zip": {
+      "size": 76589,
+      "sha1": "2ee43484acbaa140b963656260e8360767644fd1"
+    }
+  },
+  "files": {},
+  "states": {
+    "Donkey Kong Land 2 (USA, Europe) (SGB Enhanced)_1.ss": {
+      "size": 291312,
+      "sha1": "2539d06b8254b96bb1368a60518701cf21bc83fd",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": null,
+      "header_check": "OK: 01000000 7a1c0100 'SNGB' (SGB core tag)"
+    }
+  },
+  "note": "Not in corpus (gb/sgb-mister is empty). Only a state was posted, no .sav."
+}

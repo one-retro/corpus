@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "psx",
+  "core": "psx-mister",
+  "url": "https://github.com/MiSTer-devel/PSX_MiSTer/files/14652555/Warhammer_-_Shadow_of_the_Horned_Rat_USA_3.zip",
+  "source_page": "https://github.com/MiSTer-devel/PSX_MiSTer/issues/252",
+  "source": "GitHub (MiSTer-devel/PSX_MiSTer issue #252)",
+  "author": "birdybro",
+  "posted": "2024-03-19",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Before the loading screen after mission 2 'Escort to Holst' (then black screen).",
+  "in_corpus": true,
+  "archive": {
+    "Warhammer_-_Shadow_of_the_Horned_Rat_USA_3.zip": {
+      "size": 1294550,
+      "sha1": "2050ed77c39e0a3e7f8b7e3e9ae8c84d66cbc02a"
+    }
+  },
+  "files": {},
+  "states": {
+    "Warhammer_-_Shadow_of_the_Horned_Rat_USA_3.ss": {
+      "size": 4194304,
+      "sha1": "d8024473b26bd326759af271322b631c06ea9bef",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": "PSX_DualSDRAM20230330",
+      "header_check": "OK: 4194304 bytes, u32 counter, u32 0x000ffffe words (PSX_MiSTer layout)"
+    }
+  },
+  "note": "Originally posted by RacingWingman (2023-05-08) as a Discord link; re-uploaded to GitHub by birdybro on 2024-03-19. BIOS 5000."
+}

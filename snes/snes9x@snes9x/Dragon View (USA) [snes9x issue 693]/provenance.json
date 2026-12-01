@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "snes",
+  "core": "snes9x@snes9x",
+  "url": "https://github.com/snes9xgit/snes9x/files/5978459/Dragon.View.USA.zip",
+  "source_page": "https://github.com/snes9xgit/snes9x/issues/693",
+  "source": "GitHub (snes9xgit/snes9x issue #693)",
+  "author": "Tatsuya79",
+  "posted": "2021-02-14",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "End of the desert temple: walk through the left door to crash.",
+  "in_corpus": false,
+  "archive": {
+    "Dragon.View.USA.zip": {
+      "size": 103891,
+      "sha1": "7e94a7b3ddc82c65184ce2b255351c38a1b06456"
+    }
+  },
+  "files": {},
+  "states": {
+    "Dragon View (USA).000": {
+      "size": 823409,
+      "sha1": "46b01fb0f4587e6bd6acef527b7e9a2ac5314941",
+      "format": "Snes9x '#!s9xsnp:' snapshot, uncompressed",
+      "emulator_version": "nightly standalone win x64 (Feb 2021)",
+      "header_check": "Differs: uncompressed '#!s9xsnp:001x' (standalone normally gzips)"
+    }
+  },
+  "note": "Not in corpus. Bug first seen in RetroArch's snes9x core; uncompressed state suggests the libretro core wrote it despite the .000 name."
+}

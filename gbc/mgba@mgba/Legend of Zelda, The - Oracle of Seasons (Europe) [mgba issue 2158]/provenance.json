@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "gbc",
+  "core": "mgba@mgba",
+  "url": "https://github.com/mgba-emu/mgba/files/6442749/LOZ.-.OFS.ss1.zip",
+  "source_page": "https://github.com/mgba-emu/mgba/issues/2158",
+  "source": "GitHub (mgba-emu/mgba issue #2158)",
+  "author": "Chocolateunu",
+  "posted": "2021-05-07",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "State requested by the dev for a 'black screen when loading a save point' problem.",
+  "in_corpus": false,
+  "archive": {
+    "LOZ.-.OFS.ss1.zip": {
+      "size": 18166,
+      "sha1": "46c87ab07d62736a7900869c67ff73a022f234ac"
+    }
+  },
+  "files": {},
+  "states": {
+    "Zelda - Oracle of Seasons.ss1": {
+      "size": 17931,
+      "sha1": "c3b19338ff152bda4e82cac627e6c84bf58fefcd",
+      "format": "mGBA save state (.ssN): a PNG screenshot carrying the state in its gbAs/gbAx chunks, or a raw state",
+      "emulator_version": "0.9.1 (from the same poster's bug-report archive)",
+      "header_check": "OK: PNG with mGBA state chunk (gbAs/gbAx)"
+    }
+  },
+  "note": "in_corpus false: corpus has the game but not this version (gbc/gambatte/Legend of Zelda, The - Oracle of Seasons (USA, Australia) (corpus has USA only)). European ROM; file mtime 2020-11-19, so possibly saved by an older mGBA than 0.9.1 (executable was in a mGBA-0.8.4 folder)."
+}

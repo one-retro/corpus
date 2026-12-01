@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "n64",
+  "core": "mupen64plus",
+  "url": "https://github.com/gonetz/GLideN64/files/1312802/Legend.of.Zelda.The.-.Ocarina.of.Time.U.V1.2.st1.zip",
+  "source_page": "https://github.com/gonetz/GLideN64/issues/1579",
+  "source": "GitHub (gonetz/GLideN64 issue #1579)",
+  "author": "RicardoMVA",
+  "posted": "2017-09-19",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "State 'for convenience (mupen)' showing MSAA black lines.",
+  "in_corpus": true,
+  "archive": {
+    "Legend.of.Zelda.The.-.Ocarina.of.Time.U.V1.2.st1.zip": {
+      "size": 1642022,
+      "sha1": "5d0578282268888b2d15d24b8133c7dc37f57c4c"
+    }
+  },
+  "files": {},
+  "states": {
+    "Legend of Zelda, The - Ocarina of Time (U) (V1.2) [!].st1": {
+      "size": 1658694,
+      "sha1": "3fbd562af24949f6abbce7a8e01a50f64f5d41fc",
+      "format": "Mupen64Plus save state: gzip of 'M64+SAVE' + version + machine state, <GoodName>.st0-.st9",
+      "emulator_version": null,
+      "header_check": "OK: gzip; inner starts 'M64+SAVE' (Mupen64Plus) v1.1"
+    }
+  },
+  "note": "Emulator detail: frontend not named."
+}

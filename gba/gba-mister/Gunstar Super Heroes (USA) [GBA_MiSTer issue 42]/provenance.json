@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "gba",
+  "core": "gba-mister",
+  "url": "https://github.com/MiSTer-devel/GBA_MiSTer/files/4034421/Gunstar.Super.Heroes.USA.ss.zip",
+  "source_page": "https://github.com/MiSTer-devel/GBA_MiSTer/issues/42",
+  "source": "GitHub (MiSTer-devel/GBA_MiSTer issue #42)",
+  "author": "Optiroc",
+  "posted": "2020-01-08",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Level 2 stage 1 with sprite priority issue under the status bar.",
+  "in_corpus": false,
+  "archive": {
+    "Gunstar.Super.Heroes.USA.ss.zip": {
+      "size": 36051,
+      "sha1": "f84da00160ee178b5cdc340db42b4c5048d00078"
+    }
+  },
+  "files": {},
+  "states": {
+    "Gunstar Super Heroes (USA).ss": {
+      "size": 396572,
+      "sha1": "e1dcfb32aef989fb2ef8097947b5afe43d86ffce",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": null,
+      "header_check": "Differs: 396572 bytes and size word 0x18345 (4 bytes shorter than later GBA_MiSTer states)"
+    }
+  },
+  "note": "Not in corpus. Very early core (Jan 2020), older state layout."
+}

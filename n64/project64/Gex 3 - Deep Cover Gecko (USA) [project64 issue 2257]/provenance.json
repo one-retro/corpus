@@ -1,0 +1,34 @@
+{
+  "method": "downloaded",
+  "system": "n64",
+  "core": "project64",
+  "url": "https://github.com/project64/project64/files/9159089/Gex.3.Deep.Cover.Gec-Save.State.zip",
+  "source_page": "https://github.com/project64/project64/issues/2257",
+  "source": "GitHub (project64/project64 issue #2257)",
+  "author": "dftf-stu",
+  "posted": "2022-07-21",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Gameplay state from a random-crash report; zip nests the .pj.zip plus the Cont_1 .mpk.",
+  "in_corpus": false,
+  "archive": {
+    "Gex.3.Deep.Cover.Gec-Save.State.zip": {
+      "size": 1532103,
+      "sha1": "7e3f08723dcad61c36fdd93b30253c29fb40ff10"
+    }
+  },
+  "files": {
+    "Gex 3 Deep Cover Gec_Cont_1.mpk": {
+      "size": 32768,
+      "sha1": "fec72bb7c665b041b5e43a79b11c66775a5f8d1f"
+    }
+  },
+  "states": {
+    "Gex 3 - Deep Cover Gecko (U).pj.zip": {
+      "size": 1546751,
+      "sha1": "c53772e7336570277e18de844bd0ad40a0efee0f",
+      "format": "Project64 save state: a zip holding <GoodName>.pj[N] (machine state, starts with the SaveID) and <GoodName>.dat; Save/<game dir>/<GoodName>.pj[N].zip"
+    }
+  },
+  "note": "Not in corpus. The poster's archive wraps Project64's own .pj.zip.The downloaded .pj*.zip is Project64's native zipped state (.pj + .dat inside), not a re-archive. The upload is the game's Project64 Save folder (Gex 3 Deep Cover Gec-50871F39AA418697D11BE4D44BF9F1A7/) zipped by the poster: Project64's own .pj.zip and the Controller Pak beside it."
+}

@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "psp",
+  "core": "ppsspp@ppsspp",
+  "url": "https://github.com/user-attachments/files/18253383/UCUS98668_1.00_3.ppst.zip",
+  "source_page": "https://github.com/hrydgard/ppsspp/issues/19755",
+  "source": "GitHub (hrydgard/ppsspp issue #19755)",
+  "author": "momegresi",
+  "posted": "2024-12-26",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Bonn area 4, final area before a crash after the angel boss.",
+  "in_corpus": false,
+  "archive": {
+    "UCUS98668_1.00_3.ppst.zip": {
+      "size": 14653468,
+      "sha1": "1273dfafdd61e98f036e3c09ad574401d7cbcd7f"
+    }
+  },
+  "files": {},
+  "states": {
+    "UCUS98668_1.00_3.ppst": {
+      "size": 14696555,
+      "sha1": "4955539150776feadc29d6017ea5ef609b05c28a",
+      "format": "PPSSPP save state (.ppst, compressed), <game id>_<version>_<slot>.ppst; .jpg thumbnail and .undo.ppst beside it",
+      "emulator_version": "v1.17.1 (issue's 'affected version')",
+      "header_check": "OK: PPSSPP state header (u32 5, compressed flag)"
+    }
+  },
+  "note": "Not in corpus. A maintainer (sum2012) also posted the same name earlier (18253330) as a backup."
+}

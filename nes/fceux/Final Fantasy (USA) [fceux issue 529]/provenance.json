@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "nes",
+  "core": "fceux",
+  "url": "https://github.com/TASEmulators/fceux/files/8923415/Final.Fantasy.USA.zip",
+  "source_page": "https://github.com/TASEmulators/fceux/issues/529",
+  "source": "GitHub (TASEmulators/fceux issue #529)",
+  "author": "ReyVGM",
+  "posted": "2022-06-16",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Stepping onto an altar after a fiend, where the polygon effect is missing.",
+  "in_corpus": true,
+  "archive": {
+    "Final.Fantasy.USA.zip": {
+      "size": 9132,
+      "sha1": "cca2d566b472560d41fe6b389fb47bd2e6b32fba"
+    }
+  },
+  "files": {},
+  "states": {
+    "Final Fantasy (USA).fc1": {
+      "size": 87550,
+      "sha1": "3307224b475a8e4ff0e4e35246fdb9452c15c884",
+      "format": "FCEUX save state ('FCSX', compressed), <ROM stem>.fcN",
+      "emulator_version": "2.6.4",
+      "header_check": "OK: 'FCSX' (compressed FCEUX state)"
+    }
+  },
+  "note": null
+}

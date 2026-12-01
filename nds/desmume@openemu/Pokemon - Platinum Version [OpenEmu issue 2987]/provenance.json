@@ -1,0 +1,41 @@
+{
+  "method": "downloaded",
+  "system": "nds",
+  "core": "desmume@openemu",
+  "url": "https://github.com/OpenEmu/OpenEmu/files/681566/Save-Game-43.2017-01-02.081634.0000.oesavestate.zip",
+  "source_page": "https://github.com/OpenEmu/OpenEmu/issues/2987",
+  "source": "GitHub (OpenEmu/OpenEmu issue #2987)",
+  "author": "DenizOlgun",
+  "posted": "2017-01-03",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Before an in-game save that freezes the game.",
+  "in_corpus": false,
+  "archive": {
+    "Save-Game-43.2017-01-02.081634.0000.oesavestate.zip": {
+      "size": 2254285,
+      "sha1": "7ba4e7dd8d8b65fbf802f3db0d7b61836ad49044"
+    }
+  },
+  "files": {},
+  "states": {
+    "Save-Game-43 2017-01-02 081634 +0000.oesavestate/Info.plist": {
+      "size": 548,
+      "sha1": "5d8fd268b4336973a848db621aed3f1e076c65fe",
+      "format": "OpenEmu save state bundle (.oesavestate): Info.plist, ScreenShot, State (the core's own state)"
+    },
+    "Save-Game-43 2017-01-02 081634 +0000.oesavestate/ScreenShot": {
+      "size": 121270,
+      "sha1": "7711a274d1048e0cb8adb97a1487d068f379d6b7",
+      "format": "OpenEmu save state bundle (.oesavestate): Info.plist, ScreenShot, State (the core's own state)"
+    },
+    "Save-Game-43 2017-01-02 081634 +0000.oesavestate/State": {
+      "size": 2173363,
+      "sha1": "48f867c828390115a9847f5f89d1ffc65dbad207",
+      "format": "OpenEmu save state bundle (.oesavestate): Info.plist, ScreenShot, State (the core's own state)",
+      "emulator_version": null,
+      "header_check": "OK: .oesavestate bundle; State starts 'DeSmuME SState'"
+    }
+  },
+  "note": "Emulator detail: core org.openemu.desmume 0.9.11. Not in corpus. ROM MD5 ab828b0d13f09469a71460a34d0de51b. A second state (Save-Game-34) is on the issue, not downloaded."
+}

@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "n64",
+  "core": "mupen64plus",
+  "url": "https://github.com/mupen64plus/mupen64plus-core/files/546296/Paper.Mario.U.st0.zip",
+  "source_page": "https://github.com/mupen64plus/mupen64plus-core/issues/197",
+  "source": "GitHub (mupen64plus/mupen64plus-core issue #197)",
+  "author": "fzurita",
+  "posted": "2016-10-23",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Slot save; load and press Start to reproduce a crash.",
+  "in_corpus": true,
+  "archive": {
+    "Paper.Mario.U.st0.zip": {
+      "size": 1088234,
+      "sha1": "2f25a11df1f69b3fd8a8cf5a3398d34a3aa21c98"
+    }
+  },
+  "files": {},
+  "states": {
+    "Paper Mario (U) [!].st0": {
+      "size": 1110733,
+      "sha1": "5190f8307b71eef7f03bfdde765c9f917eef972c",
+      "format": "Mupen64Plus save state: gzip of 'M64+SAVE' + version + machine state, <GoodName>.st0-.st9",
+      "emulator_version": null,
+      "header_check": "OK: gzip; inner starts 'M64+SAVE' (Mupen64Plus) v1.0"
+    }
+  },
+  "note": "Emulator detail: fzurita, likely Mupen64Plus AE/FZ Android, 2016. Frontend not named; fzurita maintains Mupen64Plus FZ (Android)."
+}

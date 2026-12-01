@@ -1,0 +1,29 @@
+{
+  "method": "downloaded",
+  "system": "n64",
+  "core": "project64",
+  "url": "https://github.com/project64/project64/files/10048939/Donkey.Kong.64.U.pj.zip",
+  "source_page": "https://github.com/project64/project64/issues/2308",
+  "source": "GitHub (project64/project64 issue #2308)",
+  "author": "Superjustinbros",
+  "posted": "2022-11-20",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Boot freeze before the DK Rap (state at the black screen).",
+  "in_corpus": true,
+  "archive": {
+    "Donkey.Kong.64.U.pj.zip": {
+      "size": 1388744,
+      "sha1": "627cd16ad078d2b9adc5b5f2236a1ef6bcf789a7"
+    }
+  },
+  "files": {},
+  "states": {
+    "Donkey Kong 64 (U).pj.zip": {
+      "size": 1388744,
+      "sha1": "627cd16ad078d2b9adc5b5f2236a1ef6bcf789a7",
+      "format": "Project64 save state: a zip holding <GoodName>.pj[N] (machine state, starts with the SaveID) and <GoodName>.dat; Save/<game dir>/<GoodName>.pj[N].zip"
+    }
+  },
+  "note": "The downloaded .pj*.zip is Project64's native zipped state (.pj + .dat inside), not a re-archive."
+}

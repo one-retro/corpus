@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Core Identifier</key>
+	<string>org.openemu.mGBA</string>
+	<key>Core Version</key>
+	<string>0.7.3</string>
+	<key>Name</key>
+	<string>Save-Game-3 2020-03-22 16:21:26 -0500</string>
+	<key>ROM MD5</key>
+	<string>f891153d06a4cc8b1e8ff6e5ba972649</string>
+	<key>Timestamp</key>
+	<date>2020-03-22T21:21:30Z</date>
+	<key>Version</key>
+	<string>1.0</string>
+</dict>
+</plist>

@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "nds",
+  "core": "melonds@melonds",
+  "url": "https://github.com/user-attachments/files/24923585/GHOST.TRICK.Detective.phantome.ml1.zip",
+  "source_page": "https://github.com/melonDS-emu/melonDS/issues/2557",
+  "source": "GitHub (melonDS-emu/melonDS issue #2557)",
+  "author": "poudink",
+  "posted": "2026-01-28",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Ghost Trick text box rendering on the blackmagic3 renderer.",
+  "in_corpus": false,
+  "archive": {
+    "GHOST.TRICK.Detective.phantome.ml1.zip": {
+      "size": 1803144,
+      "sha1": "ee112eb4f401459789ea7346148229ddd463cb2d"
+    }
+  },
+  "files": {},
+  "states": {
+    "GHOST TRICK Détective phantôme.ml1": {
+      "size": 19244247,
+      "sha1": "ca3f410873cc5e364fe0afb7191d28fd9954325d",
+      "format": "melonDS save state ('MELN' header), <ROM stem>.mlN",
+      "emulator_version": "blackmagic3 branch build (Jan 2026)",
+      "header_check": "OK: 'MELN' v14"
+    }
+  },
+  "note": "Not in corpus."
+}

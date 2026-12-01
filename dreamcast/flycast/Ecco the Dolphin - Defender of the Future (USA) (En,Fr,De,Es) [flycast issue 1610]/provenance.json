@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "dreamcast",
+  "core": "flycast",
+  "url": "https://github.com/user-attachments/files/16739623/Ecco.the.Dolphin.-.Defender.of.the.Future.USA.En.Fr.De.Es.state.zip",
+  "source_page": "https://github.com/flyinghead/flycast/issues/1610",
+  "source": "GitHub (flyinghead/flycast issue #1610)",
+  "author": "mfigueirido",
+  "posted": "2024-08-24",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Scene with transparency problems needing ~90 layers.",
+  "in_corpus": false,
+  "archive": {
+    "Ecco.the.Dolphin.-.Defender.of.the.Future.USA.En.Fr.De.Es.state.zip": {
+      "size": 10935804,
+      "sha1": "f3314957ca990075bba4b09760ce2398109f8352"
+    }
+  },
+  "files": {},
+  "states": {
+    "Ecco the Dolphin - Defender of the Future (USA) (En,Fr,De,Es).state": {
+      "size": 11033770,
+      "sha1": "47c0694464472e94b9c197d6443fb93710174925",
+      "format": "RetroArch save state: rzip-compressed RASTATE or a bare core state (.state, .stateN, .state.auto)",
+      "emulator_version": null,
+      "header_check": "OK: 'FLYSAVE1' (Flycast state)"
+    }
+  },
+  "note": "Emulator detail: flycast core (Aug 2024. Issue is about RetroArch, so likely the libretro core. Dreamcast version (corpus has only the PS2 Ecco)."
+}

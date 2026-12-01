@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "gbc",
+  "core": "boytacean@web",
+  "url": "https://raw.githubusercontent.com/pkmnrandom/save/main/POKEMON_GLDAAUE.s5",
+  "source_page": "https://github.com/joamag/boytacean/issues/8",
+  "source": "GitHub (joamag/boytacean issue #8)",
+  "author": "pkmnrandom",
+  "posted": "2025-03-04",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Player's own in-progress state that stopped loading after a boytacean update (linked repo).",
+  "in_corpus": true,
+  "archive": {
+    "POKEMON_GLDAAUE.s5": {
+      "size": 66346,
+      "sha1": "81e2f6980bfa936a521965b4910070f8884a31ce"
+    }
+  },
+  "files": {},
+  "states": {
+    "POKEMON_GLDAAUE.s5": {
+      "size": 66346,
+      "sha1": "81e2f6980bfa936a521965b4910070f8884a31ce",
+      "format": "Boytacean save state (BOS container, 'BOSC')",
+      "emulator_version": null,
+      "header_check": "OK: 'BOSC' (Boytacean BOS container)"
+    }
+  },
+  "note": "Emulator detail: pre-0.11.0 web build. The linked repo also holds the ROM (not downloaded). Hosted in a user repo, not an attachment."
+}

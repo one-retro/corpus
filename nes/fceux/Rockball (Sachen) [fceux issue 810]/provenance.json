@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "nes",
+  "core": "fceux",
+  "url": "https://github.com/user-attachments/files/22450085/Rockball.Sachen.savestate.zip",
+  "source_page": "https://github.com/TASEmulators/fceux/issues/810",
+  "source": "GitHub (TASEmulators/fceux issue #810)",
+  "author": "kage2051",
+  "posted": "2025-09-21",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Ending/credits, where text is the wrong colour.",
+  "in_corpus": false,
+  "archive": {
+    "Rockball.Sachen.savestate.zip": {
+      "size": 22736,
+      "sha1": "bc39d3f4e01a774f49c96a029390a0b8c86e0074"
+    }
+  },
+  "files": {},
+  "states": {
+    "Rockball Sachen.fc8": {
+      "size": 638653,
+      "sha1": "a4333dc7c519da1d366d14453c21be8a9539d460",
+      "format": "FCEUX save state ('FCSX', compressed), <ROM stem>.fcN",
+      "emulator_version": null,
+      "header_check": "OK: 'FCSX'"
+    }
+  },
+  "note": "Not in corpus (unlicensed)."
+}

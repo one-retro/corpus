@@ -1,0 +1,58 @@
+{
+  "method": "downloaded",
+  "system": "psx",
+  "core": "psx-mister",
+  "url": [
+    "https://github.com/MiSTer-devel/PSX_MiSTer/files/10203110/Aconcagua.Japan.Disc.1._Savestates.zip",
+    "https://github.com/MiSTer-devel/PSX_MiSTer/files/10203110/Aconcagua.Japan.Disc.1._Savestates.zip",
+    "https://github.com/MiSTer-devel/PSX_MiSTer/files/10203720/Aconcagua.Japan.Disc.2._Savestate.zip"
+  ],
+  "source_page": "https://github.com/MiSTer-devel/PSX_MiSTer/issues/215",
+  "source": "GitHub (MiSTer-devel/PSX_MiSTer issue #215)",
+  "author": "mailcty",
+  "posted": "2022-12-11",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "State 1: pick up the book on the floor (sound buzzing). / State 2: activate the fire alarm (sound buzzing). / Disc 2: open Julia's inventory and enable her lighter.",
+  "in_corpus": true,
+  "archive": {
+    "Aconcagua.Japan.Disc.1._Savestates.zip": {
+      "size": 3421517,
+      "sha1": "3eaf23b6e4a331696184cc4a650a467bd9740aa0"
+    },
+    "Aconcagua.Japan.Disc.2._Savestate.zip": {
+      "size": 1744723,
+      "sha1": "ed64b3700fbefa294f2df1035d4e533226dc63a1"
+    }
+  },
+  "files": {
+    "Aconcagua (Japan).sav": {
+      "size": 131072,
+      "sha1": "73573f3178edca1a703d4f066c66d619ccccc7eb"
+    }
+  },
+  "states": {
+    "Aconcagua (Japan) (Disc 1)_1.ss": {
+      "size": 4194304,
+      "sha1": "d7a7585b6f2f1979936e069310c7834958075886",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": "PSX_unstable_20221209_168f57",
+      "header_check": "OK: 4194304 bytes, u32 counter, u32 0x000ffffe words (PSX_MiSTer layout)"
+    },
+    "Aconcagua (Japan) (Disc 1)_2.ss": {
+      "size": 4194304,
+      "sha1": "16259fd5ccd1f6b94f2232c0aef9a3ad09c6c16f",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": "PSX_unstable_20221209_168f57",
+      "header_check": "OK: 4194304 bytes, u32 counter, u32 0x000ffffe words (PSX_MiSTer layout)"
+    },
+    "Aconcagua (Japan) (Disc 2)_1.ss": {
+      "size": 4194304,
+      "sha1": "51af77ab1f5f6278fb259065085fedb0df9e1fcc",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": "PSX_unstable_20221209_168f57",
+      "header_check": "OK: 4194304 bytes, u32 counter, u32 0x000ffffe words (PSX_MiSTer layout)"
+    }
+  },
+  "note": "Core dev replied 'Savestate will not be fixed, they are already broken' (made on a build with the bug). Same zip as _1. Issue also has the .sav (Aconcagua.Japan._Save.zip, kept)."
+}

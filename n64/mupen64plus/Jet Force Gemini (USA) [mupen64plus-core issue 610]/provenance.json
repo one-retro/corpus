@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "n64",
+  "core": "mupen64plus",
+  "url": "https://github.com/mupen64plus/mupen64plus-core/files/2781086/Jet.Force.Gemini_state.zip",
+  "source_page": "https://github.com/mupen64plus/mupen64plus-core/issues/610",
+  "source": "GitHub (mupen64plus/mupen64plus-core issue #610)",
+  "author": "fzurita",
+  "posted": "2019-01-22",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Interior Goldwood exit: enter the sparkly area and press A; locks up on black.",
+  "in_corpus": false,
+  "archive": {
+    "Jet.Force.Gemini_state.zip": {
+      "size": 1649006,
+      "sha1": "39edb5bbb321dac0a6628bca0eb478a64d381c2e"
+    }
+  },
+  "files": {},
+  "states": {
+    "Jet Force Gemini.st0": {
+      "size": 1666528,
+      "sha1": "0711e80b20ff869cb29e8d59ed97652e43a6ed06",
+      "format": "Mupen64Plus save state: gzip of 'M64+SAVE' + version + machine state, <GoodName>.st0-.st9",
+      "emulator_version": null,
+      "header_check": "OK: gzip; inner starts 'M64+SAVE' (Mupen64Plus) v1.4"
+    }
+  },
+  "note": "Not in corpus."
+}

@@ -1,0 +1,41 @@
+{
+  "method": "downloaded",
+  "system": "gba",
+  "core": "mgba@mgba",
+  "url": "https://github.com/mgba-emu/mgba/files/4646108/mlss-states.zip",
+  "source_page": "https://github.com/mgba-emu/mgba/issues/1756",
+  "source": "GitHub (mgba-emu/mgba issue #1756)",
+  "author": "renecatharsis",
+  "posted": "2020-05-18",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Start-screen save menu shown broken; zip also has mlss-working.ss2 and mlss-broken-mariobros.ss3.",
+  "in_corpus": true,
+  "archive": {
+    "mlss-states.zip": {
+      "size": 152041,
+      "sha1": "23ba06cea24a896ac4d1a25f0dc2a59dbb8e45af"
+    }
+  },
+  "files": {},
+  "states": {
+    "mlss-broken.ss1": {
+      "size": 57628,
+      "sha1": "a962e985c787bbbe465ef894fbdca957b134ecf6",
+      "format": "mGBA save state (.ssN): a PNG screenshot carrying the state in its gbAs/gbAx chunks, or a raw state",
+      "emulator_version": "0.8.1 win64 (OpenGL)",
+      "header_check": "OK: PNG with mGBA state chunk (gbAs/gbAx)"
+    },
+    "mlss-working.ss2": {
+      "size": 59247,
+      "sha1": "20628f8abcab461453b459996a8dec8699304f3a",
+      "format": "mGBA save state (.ssN): a PNG screenshot carrying the state in its gbAs/gbAx chunks, or a raw state"
+    },
+    "mlss-broken-mariobros.ss3": {
+      "size": 55922,
+      "sha1": "240e47454ee3dc38ab91f79dd8d4d828bf46f3a2",
+      "format": "mGBA save state (.ssN): a PNG screenshot carrying the state in its gbAs/gbAx chunks, or a raw state"
+    }
+  },
+  "note": "EU version."
+}

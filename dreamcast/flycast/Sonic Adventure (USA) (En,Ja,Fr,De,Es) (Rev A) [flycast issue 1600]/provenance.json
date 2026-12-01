@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "dreamcast",
+  "core": "flycast",
+  "url": "https://github.com/user-attachments/files/16664186/Sonic.Adventure.Save.State.zip",
+  "source_page": "https://github.com/flyinghead/flycast/issues/1600",
+  "source": "GitHub (flyinghead/flycast issue #1600)",
+  "author": "MonstrHuntr",
+  "posted": "2024-08-19",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Station Square cutscene after Emerald Coast, missing Chaos Emerald texture.",
+  "in_corpus": false,
+  "archive": {
+    "Sonic.Adventure.Save.State.zip": {
+      "size": 8771285,
+      "sha1": "a76cd62932129e5a0e10e029fa9abf76176dfca2"
+    }
+  },
+  "files": {},
+  "states": {
+    "Sonic Adventure (USA) (En,Ja,Fr,De,Es) (Rev A).state3": {
+      "size": 8866915,
+      "sha1": "2c4223a7983e6bd620dfba440abef54ede49e4b3",
+      "format": "RetroArch save state: rzip-compressed RASTATE or a bare core state (.state, .stateN, .state.auto)",
+      "emulator_version": null,
+      "header_check": "'#RZIPv1' (RetroArch rzip) wrapping a Flycast state"
+    }
+  },
+  "note": "Emulator detail: flycast core 1.15.0 (hash 6061d40. Written by RetroArch's Flycast core, not standalone Flycast. Not in corpus (no Dreamcast system)."
+}

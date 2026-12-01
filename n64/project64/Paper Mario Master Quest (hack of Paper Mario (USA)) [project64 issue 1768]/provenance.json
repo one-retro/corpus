@@ -1,0 +1,29 @@
+{
+  "method": "downloaded",
+  "system": "n64",
+  "core": "project64",
+  "url": "https://github.com/project64/project64/files/4692845/PAPER.MARIO.pj.zip",
+  "source_page": "https://github.com/project64/project64/issues/1768",
+  "source": "GitHub (project64/project64 issue #1768)",
+  "author": "AronBron",
+  "posted": "2020-05-28",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Right before defeating Huff N. Puff in Paper Mario Master Quest / MQ Jr.",
+  "in_corpus": false,
+  "archive": {
+    "PAPER.MARIO.pj.zip": {
+      "size": 1200526,
+      "sha1": "6884b18c7c140902732e47e3b2c4e8ffecc9fc95"
+    }
+  },
+  "files": {},
+  "states": {
+    "PAPER MARIO.pj.zip": {
+      "size": 1200526,
+      "sha1": "6884b18c7c140902732e47e3b2c4e8ffecc9fc95",
+      "format": "Project64 save state: a zip holding <GoodName>.pj[N] (machine state, starts with the SaveID) and <GoodName>.dat; Save/<game dir>/<GoodName>.pj[N].zip"
+    }
+  },
+  "note": "in_corpus false: corpus has the game but not this version (n64/mupen64plus/Paper Mario (USA)). ROM is the Paper Mario Master Quest hack, not retail Paper Mario (USA). GLideN64 4.0.The downloaded .pj*.zip is Project64's native zipped state (.pj + .dat inside), not a re-archive."
+}

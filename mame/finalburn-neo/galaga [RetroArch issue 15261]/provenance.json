@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "mame",
+  "core": "finalburn-neo",
+  "url": "https://github.com/libretro/RetroArch/files/11414703/save.states.zip",
+  "source_page": "https://github.com/libretro/RetroArch/issues/15261",
+  "source": "GitHub (libretro/RetroArch issue #15261)",
+  "author": "RickDangerousPi",
+  "posted": "2023-05-07",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "FBNeo states saved on 1.12.0 that do not load on 1.15.0; zip also has frogger.state1, mpatrol.state1.",
+  "in_corpus": false,
+  "archive": {
+    "save.states.zip": {
+      "size": 7712,
+      "sha1": "9d803f02755eaa4fce5bd63c3e2cb09329008dbd"
+    }
+  },
+  "files": {},
+  "states": {
+    "galaga.state2": {
+      "size": 4820,
+      "sha1": "6c62389756f71ea135c0ac2c597248263a9db2b0",
+      "format": "RetroArch save state: rzip-compressed RASTATE or a bare core state (.state, .stateN, .state.auto)",
+      "emulator_version": null,
+      "header_check": "Differs from 1.12: '#RZIPv1' (RetroArch rzip, a 1.15-era compression)"
+    }
+  },
+  "note": "Emulator detail: 1.12.0 (per poster. Doubtful: poster says 1.12.0, but rzip header suggests saved by a newer RetroArch. Arcade FBNeo, not in corpus."
+}

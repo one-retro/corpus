@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Core Identifier</key>
+	<string>org.openemu.desmume</string>
+	<key>Core Version</key>
+	<string>0.9.11</string>
+	<key>Name</key>
+	<string>Save-Game-43 2017-01-02 08:16:34 +0000</string>
+	<key>ROM MD5</key>
+	<string>ab828b0d13f09469a71460a34d0de51b</string>
+	<key>Timestamp</key>
+	<date>2017-01-02T08:16:36Z</date>
+	<key>Version</key>
+	<string>1.0</string>
+</dict>
+</plist>

@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "n64",
+  "core": "mupen64plus@rmg",
+  "url": "https://github.com/Rosalie241/RMG/files/9992672/Castlevania.zip",
+  "source_page": "https://github.com/Rosalie241/RMG/issues/57",
+  "source": "GitHub (Rosalie241/RMG issue #57)",
+  "author": "Palmsunday",
+  "posted": "2022-11-11",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Cornell's quest near crash points (picking up 'the contract', after first Dracula fight).",
+  "in_corpus": false,
+  "archive": {
+    "Castlevania.zip": {
+      "size": 1642551,
+      "sha1": "f49cab673399e2240661ee72fe6d6d91b1999f29"
+    }
+  },
+  "files": {},
+  "states": {
+    "Castlevania - Legacy of Darkness (E) (M3) [!].st0": {
+      "size": 1661065,
+      "sha1": "35790d6bee522a603973e21fb4b39329aa6d26ec",
+      "format": "Mupen64Plus save state: gzip of 'M64+SAVE' + version + machine state, <GoodName>.st0-.st9",
+      "emulator_version": null,
+      "header_check": "OK: gzip; inner starts 'M64+SAVE' (Mupen64Plus) v1.8"
+    }
+  },
+  "note": "Emulator detail: late 2022, poster asks if Flatpak-related. Not in corpus. RMG version not stated."
+}

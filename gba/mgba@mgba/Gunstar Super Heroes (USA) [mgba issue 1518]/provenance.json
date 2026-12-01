@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "gba",
+  "core": "mgba@mgba",
+  "url": "https://github.com/mgba-emu/mgba/files/3582250/Gunstar.Super.Heroes.USA.ss.zip",
+  "source_page": "https://github.com/mgba-emu/mgba/issues/1518",
+  "source": "GitHub (mgba-emu/mgba issue #1518)",
+  "author": "YaketyJoe",
+  "posted": "2019-09-06",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Level with orange dots under the status bar.",
+  "in_corpus": false,
+  "archive": {
+    "Gunstar.Super.Heroes.USA.ss.zip": {
+      "size": 55759,
+      "sha1": "2bc4886d14b7f9e2302c81d7ecdbd85bfb0587a1"
+    }
+  },
+  "files": {},
+  "states": {
+    "Gunstar Super Heroes (USA).ss6": {
+      "size": 56289,
+      "sha1": "6174bc9fe4df0c7b83f506e85d3dbe1b879f0efd",
+      "format": "mGBA save state (.ssN): a PNG screenshot carrying the state in its gbAs/gbAx chunks, or a raw state",
+      "emulator_version": null,
+      "header_check": "OK: PNG with mGBA state chunk (gbAs/gbAx)"
+    }
+  },
+  "note": "Not in corpus."
+}

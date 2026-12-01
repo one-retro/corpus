@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "snes",
+  "core": "snes9x@snes9x",
+  "url": "https://github.com/snes9xgit/snes9x/files/2801662/Secret.of.Mana.USA.zip",
+  "source_page": "https://github.com/snes9xgit/snes9x/issues/488",
+  "source": "GitHub (snes9xgit/snes9x issue #488)",
+  "author": "Cibomatto2002",
+  "posted": "2019-01-28",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Quick save at a one-frame graphical glitch.",
+  "in_corpus": true,
+  "archive": {
+    "Secret.of.Mana.USA.zip": {
+      "size": 122710,
+      "sha1": "f007c295a9b2c5613f3866dd933223053c97817a"
+    }
+  },
+  "files": {},
+  "states": {
+    "Secret of Mana (USA).000": {
+      "size": 124000,
+      "sha1": "d245e2bdedf88bdb09a19e1362090460eda59d26",
+      "format": "Snes9x save state: gzip of '#!s9xsnp:' snapshot, <ROM stem>.000-.009",
+      "emulator_version": null,
+      "header_check": "OK: gzip; inner '#!s9xsnp:0011'"
+    }
+  },
+  "note": "Version not stated (early 2019, 1.59/1.60 era)."
+}

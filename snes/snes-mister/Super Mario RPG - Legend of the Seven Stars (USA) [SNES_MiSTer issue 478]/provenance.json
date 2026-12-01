@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "snes",
+  "core": "snes-mister",
+  "url": "https://github.com/user-attachments/files/28440468/Super.Mario.RPG.-.Legend.of.the.Seven.Stars.USA._1.zip",
+  "source_page": "https://github.com/MiSTer-devel/SNES_MiSTer/issues/478",
+  "source": "GitHub (MiSTer-devel/SNES_MiSTer issue #478)",
+  "author": "odelot",
+  "posted": "2026-05-31",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Just before one or two easy battles; reaching level 2 shows an SA-1 graphical glitch on the level-up screen.",
+  "in_corpus": true,
+  "archive": {
+    "Super.Mario.RPG.-.Legend.of.the.Seven.Stars.USA._1.zip": {
+      "size": 133255,
+      "sha1": "603f3e72fb70dcf7a206c0d099c9aceb020d5c1d"
+    }
+  },
+  "files": {},
+  "states": {
+    "Super Mario RPG - Legend of the Seven Stars (USA)_1.ss": {
+      "size": 298808,
+      "sha1": "906b88b96729aea97a6c5ea108ee118d0f345fe0",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": null,
+      "header_check": "OK: 03000000 cc230100 'SNES'"
+    }
+  },
+  "note": "Poster was testing the current main branch (and his own RetroAchievements-modified builds); which build saved the state is not stated. 20260325 release named as working."
+}

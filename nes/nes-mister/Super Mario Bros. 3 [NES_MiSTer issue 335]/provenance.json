@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "nes",
+  "core": "nes-mister",
+  "url": "https://github.com/MiSTer-devel/NES_MiSTer/files/10255004/Super.Mario.Bros.3_1.ss.zip",
+  "source_page": "https://github.com/MiSTer-devel/NES_MiSTer/issues/335",
+  "source": "GitHub (MiSTer-devel/NES_MiSTer issue #335)",
+  "author": "AtomicShroom",
+  "posted": "2022-12-19",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Ending sequence of SMB3, where the floor jumps up on MiSTer.",
+  "in_corpus": false,
+  "archive": {
+    "Super.Mario.Bros.3_1.ss.zip": {
+      "size": 62606,
+      "sha1": "125c1d5654f99fcc03ddd6ec122820705545a89b"
+    }
+  },
+  "files": {},
+  "states": {
+    "Super Mario Bros. 3_1.ss": {
+      "size": 1327112,
+      "sha1": "57e82cf9d464d904fb038806f366562dc1406095",
+      "format": "MiSTer save state (savestates/<core>/<game>_<slot>.ss): u32 change counter, u32 size in 32-bit words, then the core's state",
+      "emulator_version": null,
+      "header_check": "OK: NES_MiSTer layout (counter 0)"
+    }
+  },
+  "note": "Not in corpus (no NES SMB3 folder)."
+}

@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "nes",
+  "core": "nestopia@nestopia",
+  "url": "https://github.com/TASEmulators/fceux/files/8923419/Final.Fantasy.USA.nestopia.zip",
+  "source_page": "https://github.com/TASEmulators/fceux/issues/529",
+  "source": "GitHub (TASEmulators/fceux issue #529)",
+  "author": "ReyVGM",
+  "posted": "2022-06-16",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Same altar moment, from Nestopia (where the effect works).",
+  "in_corpus": true,
+  "archive": {
+    "Final.Fantasy.USA.nestopia.zip": {
+      "size": 5798,
+      "sha1": "54a5c31649e1902641273a6ff15a08a49319995b"
+    }
+  },
+  "files": {},
+  "states": {
+    "Final Fantasy (USA).ns1": {
+      "size": 5755,
+      "sha1": "4d5f7e8d31df646f8e7388b900e71b3e0e4641ee",
+      "format": "Nestopia save state ('NST\\x1a'), <ROM stem>.nsN",
+      "emulator_version": null,
+      "header_check": "OK: 'NST\\x1a' (Nestopia state)"
+    }
+  },
+  "note": "Emulator detail: standalone, version not stated. Nestopia, not FCEUX."
+}

@@ -1,0 +1,31 @@
+{
+  "method": "downloaded",
+  "system": "nds",
+  "core": "desmume@desmume",
+  "url": "https://github.com/user-attachments/files/33008011/Kono.Quiz.Yarou.Japan.1-ds0.zip",
+  "source_page": "https://github.com/TASEmulators/desmume/issues/987",
+  "source": "GitHub (TASEmulators/desmume issue #987)",
+  "author": "sumire608",
+  "posted": "2026-10-03",
+  "licence": "none stated (a file attached to a public GitHub issue)",
+  "fetched": "2026-11-30",
+  "what_it_is": "Draw-a-circle minigame that does not respond.",
+  "in_corpus": false,
+  "archive": {
+    "Kono.Quiz.Yarou.Japan.1-ds0.zip": {
+      "size": 1356617,
+      "sha1": "e10fb3654073af9d504f010c35588f659547492f"
+    }
+  },
+  "files": {},
+  "states": {
+    "0323 - Kono Quiz Yarou!! (Japan).ds0": {
+      "size": 1384154,
+      "sha1": "f7b8275a6cae6402f317b9a69362076a7b4199a8",
+      "format": "DeSmuME save state ('DeSmuME SState', zlib), <ROM stem>.dsN",
+      "emulator_version": "0.9.14",
+      "header_check": "OK: 'DeSmuME SState'"
+    }
+  },
+  "note": "Not in corpus."
+}
