@@ -26,6 +26,24 @@
       "sha1": "5341d4ea9de895515d26df2916bb15a59dbfe2cf"
     }
   },
+  "states": {
+    "Pocket Monsters - Midori (Japan) (Rev 1) (SGB Enhanced).state": {
+      "size": 29133,
+      "sha1": "05d8cc727e7ca83e4c1421b5765c78aa45dbae0a",
+      "slot": 0,
+      "frame": 7643,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 246416,
+        "sha1": "45238af6f25cf2de30f496b13c321f324421ef46"
+      },
+      "core_version": "adacd0788964ed89f5c43dcbc1f3cc26deec996c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Pocket Monsters - Midori (Japan) (Rev 1) (SGB Enhanced).rtc, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Pocket Monsters - Midori (Japan) (Rev 1) (SGB Enhanced).rtc"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

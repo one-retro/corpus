@@ -22,6 +22,21 @@
       "sha1": "5a789829dae803260aa70ab74c62f35421b46ddb"
     }
   },
+  "states": {
+    "SimCity (USA).state": {
+      "size": 100803,
+      "sha1": "1b85acf659d15673f3f4f41d52b2bf6a3364284a",
+      "slot": 0,
+      "frame": 4472,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 380533,
+        "sha1": "d9c8605159872cdef041575305516c411c89bd93"
+      },
+      "core_version": "10.6",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

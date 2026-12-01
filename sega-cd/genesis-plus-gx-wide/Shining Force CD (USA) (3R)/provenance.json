@@ -26,6 +26,21 @@
       "sha1": "28445e81baf2bd01797ae58e81b75de7ebbd82fd"
     }
   },
+  "states": {
+    "Shining Force CD (USA) (3R).state": {
+      "size": 466222,
+      "sha1": "50302d3f7de0b5fc7971e30dbb68a95ff938754a",
+      "slot": 0,
+      "frame": 9914,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 1036288,
+        "sha1": "77e77be9f4f5c5cfd8b1760e67a60968227633cb"
+      },
+      "core_version": "v1.7.4 b7ad005",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

@@ -22,6 +22,24 @@
       "sha1": "119916872aaedf447c1674d09b5df014af7f9082"
     }
   },
+  "states": {
+    "pbobblen.state": {
+      "size": 24576,
+      "sha1": "42a49d8df674a9cbe9500a876cb582e623ce5385",
+      "slot": 0,
+      "frame": 12624,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 413488,
+        "sha1": "3a36d45af118aeb12ff02e3a8f4d4fb969148bd4"
+      },
+      "core_version": "v0.2.97.29 0ce3153",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except pbobblen.fs, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "pbobblen.fs"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": "FB Alpha 2012's libretro core has no memory card, so the game never offers CARD LOAD/SAVE; the proof shows round 1 starting after the power cycle. pbobblen.fs is the MVS backup RAM only (FB1 FS1 header, zlib)."
 }

@@ -22,6 +22,24 @@
       "sha1": "eeac6f3fc60440d0ba463ae34eb5a01c42c7efb1"
     }
   },
+  "states": {
+    "blazstar.state": {
+      "size": 18577,
+      "sha1": "a5b5c7c28c67363d889a3933013a97e14da0f30c",
+      "slot": 0,
+      "frame": 5592,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 419446,
+        "sha1": "c75e6e3be3c46661282999c9e82bd9344e896845"
+      },
+      "core_version": "0.174",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except mame2016/nvram/blazstar/saveram, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "mame2016/nvram/blazstar/saveram"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

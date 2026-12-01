@@ -22,6 +22,21 @@
       "sha1": "535f16e3bc50726e9003aa9eb28473d4d152ddb0"
     }
   },
+  "states": {
+    "Final Lap 2000 (Japan).state": {
+      "size": 3883,
+      "sha1": "ecf05b4a4c6dd9a9df1dd295e534d6f9346679d8",
+      "slot": 0,
+      "frame": 2594,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 88982,
+        "sha1": "a5368dcd603949847f3919127a0b7a7c8884c1fb"
+      },
+      "core_version": "v0.9.35.1 4b01295",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

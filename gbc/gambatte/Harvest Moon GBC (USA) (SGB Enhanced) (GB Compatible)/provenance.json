@@ -26,6 +26,24 @@
       "sha1": "06d78df2eca47b47e7e580e29bf19a6a4dc476ea"
     }
   },
+  "states": {
+    "Harvest Moon GBC (USA) (SGB Enhanced) (GB Compatible).state": {
+      "size": 11015,
+      "sha1": "1eeb021ff954eb91cadba38072f31b55763cfe64",
+      "slot": 0,
+      "frame": 10968,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 59650,
+        "sha1": "c3f1bdad1ae35ae5ad8ede55c819c51862046351"
+      },
+      "core_version": "v0.5.0-netlink 77f2567",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Harvest Moon GBC (USA) (SGB Enhanced) (GB Compatible).rtc, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Harvest Moon GBC (USA) (SGB Enhanced) (GB Compatible).rtc"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

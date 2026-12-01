@@ -22,6 +22,21 @@
       "sha1": "9174748ae4fc73c6df4247ae91cce02c95161a29"
     }
   },
+  "states": {
+    "StarTropics (USA).state": {
+      "size": 1192,
+      "sha1": "ae08dca6d74798578b1f11b8107cd8bf15b6be92",
+      "slot": 0,
+      "frame": 1528,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 6509,
+        "sha1": "b5d3a8ae43c4717f9d869798d4b2748985613d5a"
+      },
+      "core_version": "2.0.0 f1e02d1",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": "runner: work/nes/runner/retro-run (tools/retro-run with RetroArch's init order and a disk control interface)"
 }

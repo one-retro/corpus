@@ -26,6 +26,21 @@
       "sha1": "5b942d21a03fd181067d74d40c8f7d032131c25c"
     }
   },
+  "states": {
+    "Pokemon - Yellow Version - Special Pikachu Edition (USA, Europe) (CGB+SGB Enhanced).state": {
+      "size": 4367,
+      "sha1": "c8b3cf639975482d07f3835b698c3886641c5370",
+      "slot": 0,
+      "frame": 8093,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 85243,
+        "sha1": "ca912cd8057dbd5f2eef4865ea54ce407cf90c31"
+      },
+      "core_version": "v0.8.3 0392c9c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

@@ -23,6 +23,24 @@
       "sha1": "edfe560496efb5bc8f68ca781f2531406a2da0df"
     }
   },
+  "states": {
+    "Pokemon Mystery Dungeon - Explorers of Sky (USA).state": {
+      "size": 1369184,
+      "sha1": "e5d57979c608774c27c6736319373d50c41f6a45",
+      "slot": 0,
+      "frame": 53359,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 8388608,
+        "sha1": "afbc970ea701f3961bcff71f61c39c8a2ee268bd"
+      },
+      "core_version": "9a26653",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Pokemon Mystery Dungeon - Explorers of Sky (USA).sav, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Pokemon Mystery Dungeon - Explorers of Sky (USA).sav"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

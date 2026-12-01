@@ -22,6 +22,24 @@
       "sha1": "84c973ad077234a8a218c3eb868aeed062cedd4f"
     }
   },
+  "states": {
+    "Baseball Stars - Pocket Sports Series (Japan, Europe) (En,Ja).state": {
+      "size": 7800,
+      "sha1": "deaa01c6a0ae03bdbc5506ed531283a15305efc6",
+      "slot": 0,
+      "frame": 2192,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 39001,
+        "sha1": "6c8edb3ecdcb95fe7ab7d6300a080e2b23d36075"
+      },
+      "core_version": "v1.29.0.0 a50d5ac",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Baseball Stars - Pocket Sports Series (Japan, Europe) (En,Ja).flash, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Baseball Stars - Pocket Sports Series (Japan, Europe) (En,Ja).flash"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": "The game's option save does not survive in Beetle NeoPop: its HLE VECT_FLASHERS (block erase) is a no-op except for block 31 of a 2 MiB cart (mednafen/ngp/biosHLE.c @a50d5ac), so the old option sector at 0x2F8000 is never erased and the game reads it back (proof.png shows the defaults EXTRA INNINGS / CALLED ON after the reset). The same file shape loaded from RACE's .ngf works in Beetle."
 }

@@ -22,6 +22,21 @@
       "sha1": "2ddff0ce449363ecdcd73b21f77a8a1d19aba2cb"
     }
   },
+  "states": {
+    "Moldorian - Hikari to Yami no Sister (Japan).state": {
+      "size": 46515,
+      "sha1": "b0e8de4e9bb1b32e503dae8e1218ea7b6c740eb4",
+      "slot": 0,
+      "frame": 3380,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 201970,
+        "sha1": "df5da9d5f2a58e11775c099370a6c8c8298d49fa"
+      },
+      "core_version": "3.9.27",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

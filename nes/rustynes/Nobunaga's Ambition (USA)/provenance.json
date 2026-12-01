@@ -23,6 +23,21 @@
       "sha1": "669c5bddb51e54304d494745e224283475225b3d"
     }
   },
+  "states": {
+    "Nobunaga's Ambition (USA).state": {
+      "size": 7262,
+      "sha1": "7c4800e3fa49a89753ecf0a592b3816ba90fe1bc",
+      "slot": 0,
+      "frame": 53680,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 32329,
+        "sha1": "57bedb6b8ff02336b2ca26fc5905a31e9916abbe"
+      },
+      "core_version": "3.7.1",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

@@ -26,6 +26,24 @@
       "sha1": "040f2caf48954aa024dd34d89d317db49c4769eb"
     }
   },
+  "states": {
+    "Daikaijuu Monogatari II (Japan).state": {
+      "size": 79315,
+      "sha1": "ad4247746c39c80694dcab962e61760cb5459bd7",
+      "slot": 0,
+      "frame": 23538,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 307489,
+        "sha1": "1577d4ebf51cdd51d5b5a63dc9153e2c6b3c656c"
+      },
+      "core_version": "v0.9.26 5f05e4c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Daikaijuu Monogatari II (Japan).rtc, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Daikaijuu Monogatari II (Japan).rtc"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": "mednafen_snes writes its own .srm (and an empty .rtc) into the save directory and exposes no save RAM through the libretro API; the core then aborts (SIGABRT) while unloading, after the files are written, so make-save.py did not file it. Filed from the run directory by work/snes/file_aborted.py."
 }

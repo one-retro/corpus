@@ -22,6 +22,21 @@
       "sha1": "2b40d6c133f05c600d65ff50db77ce919d20bac1"
     }
   },
+  "states": {
+    "Sonic The Hedgehog 3 (USA).state": {
+      "size": 43575,
+      "sha1": "c5e2de2a55005809d275021fd396f8c24534eea8",
+      "slot": 0,
+      "frame": 2220,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 1132752,
+        "sha1": "8ff1c13c9f5bd428161cc261de2a247a30a96ab9"
+      },
+      "core_version": "v1.6.12 bd9ae56",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

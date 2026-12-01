@@ -22,6 +22,24 @@
       "sha1": "99ead94cc29172eed1d66c5bcb7c76e3a5b569b2"
     }
   },
+  "states": {
+    "jockeygp.state": {
+      "size": 64860,
+      "sha1": "28e28c3fd06af7bff16bb2779a75c45b9fb66c1f",
+      "slot": 0,
+      "frame": 5472,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 666193,
+        "sha1": "22a81a498fdc9c9694c4ac7fab4f5c382d4ee718"
+      },
+      "core_version": "0.160 7adbf44",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except mame2015/nvram/jockeygp/saveram, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "mame2015/nvram/jockeygp/saveram"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": "MAME 2015 does not save the cartridge's 8 KiB RAM (where the game keeps the credits): only the MVS saveram is written. The credits survive the soft reset in the proof, not a real power cycle."
 }

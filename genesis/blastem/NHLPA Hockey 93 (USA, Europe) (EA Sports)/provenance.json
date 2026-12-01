@@ -22,6 +22,21 @@
       "sha1": "4f082fc9a4d5e391411274bc0ba43816f11e67b4"
     }
   },
+  "states": {
+    "NHLPA Hockey 93 (USA, Europe) (EA Sports).state": {
+      "size": 29768,
+      "sha1": "1de3e57bff42ba2b9e8b06eabd3ea874ed826482",
+      "slot": 0,
+      "frame": 70464,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 141709,
+        "sha1": "42ffe305d0ba40bf420d883eb65cf1aded3fa9d6"
+      },
+      "core_version": "1.0.1-pre",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

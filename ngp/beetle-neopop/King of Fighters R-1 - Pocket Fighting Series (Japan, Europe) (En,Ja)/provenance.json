@@ -22,6 +22,21 @@
       "sha1": "67e020df8487ce4c49971a276ff7709c257a9b40"
     }
   },
+  "states": {
+    "King of Fighters R-1 - Pocket Fighting Series (Japan, Europe) (En,Ja).state": {
+      "size": 8153,
+      "sha1": "a4d0809cd273494f452bc946cd6737321f2607d3",
+      "slot": 0,
+      "frame": 2122,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 32329,
+        "sha1": "25c73f1895742e79ecf6ca29cb77c8a2d7caa5e0"
+      },
+      "core_version": "v1.29.0.0 a50d5ac",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

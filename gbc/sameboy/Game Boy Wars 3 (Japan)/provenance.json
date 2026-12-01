@@ -22,6 +22,24 @@
       "sha1": "81746ba945e14890f9bb1a5f9034a3d3197ffc2d"
     }
   },
+  "states": {
+    "Game Boy Wars 3 (Japan).state": {
+      "size": 31523,
+      "sha1": "486a33e2982fdc800c6ce51c3aa641aab92ae65b",
+      "slot": 0,
+      "frame": 1692,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 252682,
+        "sha1": "0549e5b85dc3f47ddc2304212d845ab16ce1fa38"
+      },
+      "core_version": "1.0.5 90e2899",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Game Boy Wars 3 (Japan).srm, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Game Boy Wars 3 (Japan).srm"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

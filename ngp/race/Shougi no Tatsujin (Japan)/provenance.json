@@ -22,6 +22,21 @@
       "sha1": "2a469fb51c2e3e734d238b288782bfa110dd2560"
     }
   },
+  "states": {
+    "Shougi no Tatsujin (Japan).state": {
+      "size": 9627,
+      "sha1": "a1d3bc61655c63426a1c7be29d358698d9ad0ed5",
+      "slot": 0,
+      "frame": 4638,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 51848,
+        "sha1": "965e0b73ee58f6c5460f1296a1644453c4ff8633"
+      },
+      "core_version": "v2.16 c660d9a",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

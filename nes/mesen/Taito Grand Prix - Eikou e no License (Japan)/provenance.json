@@ -23,6 +23,21 @@
       "sha1": "060ce8dc266e7051b31b7e3d4b04538c927f8362"
     }
   },
+  "states": {
+    "Taito Grand Prix - Eikou e no License (Japan).state": {
+      "size": 1325,
+      "sha1": "549f5295f4732d6ca44a588f47711878efb5275e",
+      "slot": 0,
+      "frame": 4636,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 19456,
+        "sha1": "d4029e0fb5b3d950e27647c34bfee17ecda74da7"
+      },
+      "core_version": "0.9.9",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

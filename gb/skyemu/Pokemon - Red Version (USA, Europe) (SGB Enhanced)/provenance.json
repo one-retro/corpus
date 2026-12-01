@@ -26,6 +26,24 @@
       "sha1": "49e000dba603a397ca2a4c8f1fbcd6f066c09997"
     }
   },
+  "states": {
+    "Pokemon - Red Version (USA, Europe) (SGB Enhanced).state": {
+      "size": 27676,
+      "sha1": "cf07f10fb174ddbbec5360708d119f2b88dc2e5b",
+      "slot": 0,
+      "frame": 7633,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 246416,
+        "sha1": "91ddf242549e046e2ea8f5ca8c0f9223e55671ea"
+      },
+      "core_version": "adacd0788964ed89f5c43dcbc1f3cc26deec996c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Pokemon - Red Version (USA, Europe) (SGB Enhanced).rtc, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Pokemon - Red Version (USA, Europe) (SGB Enhanced).rtc"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

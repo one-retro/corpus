@@ -22,6 +22,21 @@
       "sha1": "a1f3b778a9a843e10ed1ec0b956f4263411ef730"
     }
   },
+  "states": {
+    "mslugx.state": {
+      "size": 16731,
+      "sha1": "09fe5caf19b67069731249dcb631cc42a9bc7144",
+      "slot": 0,
+      "frame": 3380,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 222757,
+        "sha1": "6655c4f83c027e81349ff91337ed080acd8f595d"
+      },
+      "core_version": "0.5.0",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

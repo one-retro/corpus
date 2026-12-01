@@ -30,6 +30,25 @@
       "location": "sysdir"
     }
   },
+  "states": {
+    "Deep Dungeon (Japan).state": {
+      "size": 6388,
+      "sha1": "dcf72af60e726c1d254acd27c09512a10390159c",
+      "slot": 0,
+      "frame": 2632,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 5242880,
+        "sha1": "44d4eb3fb405f7f0fc5e2ca093fe35cc9e0421cf"
+      },
+      "core_version": "6.0 4de1175",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Deep Dungeon (Japan).sav, system/CMOS.ROM, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Deep Dungeon (Japan).sav",
+        "system/CMOS.ROM"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": "fMSX writes cartridge SRAM to <ROM path without extension>.sav beside the ROM (location content-dir), not in the save directory, on unload; RETRO_MEMORY_SAVE_RAM is not used for it, so RetroArch writes no .srm. system/CMOS.ROM is the MSX2+ RTC/CMOS, written into the system directory on unload."
 }

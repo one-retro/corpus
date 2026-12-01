@@ -26,6 +26,24 @@
       "sha1": "58ec60bacace919f79ead219dc1b147ffed2fa9e"
     }
   },
+  "states": {
+    "blazstar.state": {
+      "size": 33338,
+      "sha1": "61fb5f46decca78bb430b3b3f384160bd1b00663",
+      "slot": 0,
+      "frame": 5832,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 415819,
+        "sha1": "1ce23ff3ff077a1d8a23d87157b450280f72b798"
+      },
+      "core_version": "v1.0.0.03  GIT20acf9f",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except fbneo/blazstar.fs, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "fbneo/blazstar.fs"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

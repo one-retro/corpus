@@ -22,6 +22,21 @@
       "sha1": "67008f57c6dfd95c25c591bc0fcd70dad4412cae"
     }
   },
+  "states": {
+    "Zelda II - The Adventure of Link (USA).state": {
+      "size": 1527,
+      "sha1": "629e659a444a0eab9f5d532c49e152b8d4da548c",
+      "slot": 0,
+      "frame": 2024,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 13632,
+        "sha1": "108ae8150ff2c24bfe147e5d2a793b39ddd55126"
+      },
+      "core_version": "2.0.0 f1e02d1",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": "runner: work/nes/runner/retro-run (tools/retro-run with RetroArch's init order and a disk control interface)"
 }

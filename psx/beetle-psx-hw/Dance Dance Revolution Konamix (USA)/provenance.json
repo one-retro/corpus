@@ -22,6 +22,21 @@
       "sha1": "6b9791d9bdf39183144d011ec490407cde702dfc"
     }
   },
+  "states": {
+    "Dance Dance Revolution Konamix (USA).state": {
+      "size": 851044,
+      "sha1": "49a24e18fae3f9cf0a9427d60379b58fadfea712",
+      "slot": 0,
+      "frame": 2862,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 16777216,
+        "sha1": "3da978e3458b45f89ec2b815d5e3f993ee904838"
+      },
+      "core_version": "0.9.44.1 fb70b69",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

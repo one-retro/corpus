@@ -23,6 +23,24 @@
       "sha1": "8e627172187aade57501df48d9cd89fe8eecd15a"
     }
   },
+  "states": {
+    "Mario Party DS (USA).state": {
+      "size": 1242302,
+      "sha1": "4bce77ee6ac53b59717447e4c577cc58c035a1f5",
+      "slot": 0,
+      "frame": 5558,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 6526677,
+        "sha1": "3297aafbfb07457aaf788849eba15b1ce3c52eb5"
+      },
+      "core_version": "0.9.3 4081e83",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Mario Party DS (USA).sav, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Mario Party DS (USA).sav"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

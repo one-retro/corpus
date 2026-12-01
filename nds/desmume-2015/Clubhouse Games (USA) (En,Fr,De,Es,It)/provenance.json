@@ -23,6 +23,24 @@
       "sha1": "206be05c953df7c851595ebb66a24e7be3ce0832"
     }
   },
+  "states": {
+    "Clubhouse Games (USA) (En,Fr,De,Es,It).state": {
+      "size": 1782313,
+      "sha1": "8554a989d3608b818c5a50c5360531e9752a4392",
+      "slot": 0,
+      "frame": 5796,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 12582912,
+        "sha1": "bb6c966c06a28c81831ab20c81cd208476bc7cc2"
+      },
+      "core_version": "git a06da0c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Clubhouse Games (USA) (En,Fr,De,Es,It).dsv, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Clubhouse Games (USA) (En,Fr,De,Es,It).dsv"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

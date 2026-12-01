@@ -22,6 +22,21 @@
       "sha1": "607a7fa271735483d867b46c56451ceba5c40b5c"
     }
   },
+  "states": {
+    "Legend of Zelda, The - The Minish Cap (USA).state": {
+      "size": 36647,
+      "sha1": "ddef84f0027a125bbe29c699e63bac8e7b823e3d",
+      "slot": 0,
+      "frame": 4160,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 569336,
+        "sha1": "09735003ddc32031b9ff2557b0cd1e7e3a5b3118"
+      },
+      "core_version": "v1.0.2",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

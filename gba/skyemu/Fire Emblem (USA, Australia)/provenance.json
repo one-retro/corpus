@@ -26,6 +26,24 @@
       "sha1": "be5126f8706b526b55809e57f3702bfff8682f0d"
     }
   },
+  "states": {
+    "Fire Emblem (USA, Australia).state": {
+      "size": 66244,
+      "sha1": "c988b234cb391ea4a30c5c48a9e1d15661293972",
+      "slot": 0,
+      "frame": 5600,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 581832,
+        "sha1": "2dab195c7d97217e6920cadd4ec94994b4175d68"
+      },
+      "core_version": "adacd0788964ed89f5c43dcbc1f3cc26deec996c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Fire Emblem (USA, Australia).rtc, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Fire Emblem (USA, Australia).rtc"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

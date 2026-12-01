@@ -22,6 +22,21 @@
       "sha1": "659ac11c6ffb553a57f15290a31da120f0ca1fee"
     }
   },
+  "states": {
+    "Ys Book I & II (NA).state": {
+      "size": 123432,
+      "sha1": "2709f789c9c9ef24dec23a5c787b5b5a8e542cd2",
+      "slot": 0,
+      "frame": 15474,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 418951,
+        "sha1": "eafa7163b628dbd7d8077e8d0e1d736c9505f606"
+      },
+      "core_version": "v1.29.0 974fe08",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

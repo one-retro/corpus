@@ -22,6 +22,21 @@
       "sha1": "bd859c528d1f9075274c5b379ebc1c400feef415"
     }
   },
+  "states": {
+    "Shining Force - The Sword of Hajya (USA).state": {
+      "size": 10308,
+      "sha1": "33871566bd1cc6e2b7819060da67205d0a2adfcc",
+      "slot": 0,
+      "frame": 5610,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 1036288,
+        "sha1": "532cdb0fe802e597e5b3a47147a2920740fbc85f"
+      },
+      "core_version": "v1.7.4 51348f6",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

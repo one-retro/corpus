@@ -42,6 +42,24 @@
       "sha1": "eac18874c24d1018b5244074b0a6d11468b390ad"
     }
   },
+  "states": {
+    "Ratchet & Clank - Going Commando (USA).state": {
+      "size": 8010591,
+      "sha1": "5638dc705e6506c2c689cb84bf4214b5dfbc7729",
+      "slot": 0,
+      "frame": 4540,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 100663296,
+        "sha1": "aeb8719d4a8b8816e14ef4d767f0bfe41438634e"
+      },
+      "core_version": "v2.9.138",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except system/pcsx2/memcards/Mcd001.ps2, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "system/pcsx2/memcards/Mcd001.ps2"
+      ]
+    }
+  },
   "also_written_not_filed": [
     "system/pcsx2/inis/playtime.dat",
     "system/pcsx2/logs/emulog.txt"

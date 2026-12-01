@@ -22,6 +22,24 @@
       "sha1": "bd0b77c0e3baf2666904b22644b65966187996a1"
     }
   },
+  "states": {
+    "SNK vs. Capcom - The Match of the Millennium (World) (En,Ja).state": {
+      "size": 10755,
+      "sha1": "4ed029050c099665471bab5b25d89c1919b95357",
+      "slot": 0,
+      "frame": 3972,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 51848,
+        "sha1": "975ab8ea8cbd593e2fe9804b0aafcee80b08eef1"
+      },
+      "core_version": "v2.16 c660d9a",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except SNK vs. Capcom - The Match of the Millennium (World) (En,Ja).ngf, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "SNK vs. Capcom - The Match of the Millennium (World) (En,Ja).ngf"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

@@ -23,6 +23,24 @@
       "sha1": "dc6419c52c4982be9291d5db62ba1cc9cd6046ee"
     }
   },
+  "states": {
+    "Pokemon - HeartGold Version (USA).state": {
+      "size": 1720770,
+      "sha1": "f9128f9ef6e4d991e1a9c0dd4874df969470bbc3",
+      "slot": 0,
+      "frame": 16014,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 7042774,
+        "sha1": "5a96e854f0b797ffeba2778311e7f9a71dc000aa"
+      },
+      "core_version": "0.9.3 4081e83",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Pokemon - HeartGold Version (USA).sav, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Pokemon - HeartGold Version (USA).sav"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

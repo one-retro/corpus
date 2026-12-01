@@ -22,6 +22,21 @@
       "sha1": "55e7ca0384eda770f636700182ab9f4d548b0adb"
     }
   },
+  "states": {
+    "Klonoa - Empire of Dreams (USA).state": {
+      "size": 54113,
+      "sha1": "409c0c40c234b22f00b29642e66f90500fbb19c9",
+      "slot": 0,
+      "frame": 4622,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 397888,
+        "sha1": "6ee91f5099b461b5ea804f8e1cd20b263f976df7"
+      },
+      "core_version": "0.11-212-7a12d6d",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

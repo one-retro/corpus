@@ -22,6 +22,21 @@
       "sha1": "50df9bf89b922d833f40f52bd8cdaace16a198e2"
     }
   },
+  "states": {
+    "Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan) (SGB Enhanced).state": {
+      "size": 33810,
+      "sha1": "b2e87cf6bdf4ce04487c63506ca52de3f9814e65",
+      "slot": 0,
+      "frame": 15932,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 84872,
+        "sha1": "79324f8447a08be13bb11af4b205ec51a374a8eb"
+      },
+      "core_version": "v1.0.0",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

@@ -26,6 +26,25 @@
       "sha1": "b1d0ed3b1a12e42ba32331d3cbcdb8bbc2b82923"
     }
   },
+  "states": {
+    "Daikaijuu Monogatari II (Japan).state": {
+      "size": 79009,
+      "sha1": "54fde2ece775f1708be84a2e3a1b531c8dfd3060",
+      "slot": 0,
+      "frame": 23538,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 297060,
+        "sha1": "20d65d87469bba6de706613697f4bdaf084f2373"
+      },
+      "core_version": "106",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Daikaijuu Monogatari II (Japan).rtc.ram, Daikaijuu Monogatari II (Japan).srm, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Daikaijuu Monogatari II (Japan).rtc.ram",
+        "Daikaijuu Monogatari II (Japan).srm"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

@@ -27,6 +27,25 @@
       "sha1": "1b516b606d6e1dad520ba808e538e270e1fca38a"
     }
   },
+  "states": {
+    "Picross 3D (USA) (En,Fr,Es).state": {
+      "size": 1284445,
+      "sha1": "d7029cb4b04e9113e1293b0ac6baa72682449cee",
+      "slot": 0,
+      "frame": 6432,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 5716304,
+        "sha1": "cf66bed175b9059dc1928d87938bd04181d02836"
+      },
+      "core_version": "adacd0788964ed89f5c43dcbc1f3cc26deec996c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Picross 3D (USA) (En,Fr,Es).rtc, Picross 3D (USA) (En,Fr,Es).srm, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Picross 3D (USA) (En,Fr,Es).rtc",
+        "Picross 3D (USA) (En,Fr,Es).srm"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

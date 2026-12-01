@@ -23,6 +23,24 @@
       "sha1": "db432c46113c1252da6b7cd7f820a52e9c44e34e"
     }
   },
+  "states": {
+    "Hayazashi Nidan Morita Shougi (Japan).state": {
+      "size": 178858,
+      "sha1": "819acaf5507e5765beefde1b8c247c54642499fe",
+      "slot": 0,
+      "frame": 9262,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 317440,
+        "sha1": "6af398175731ab1e325eb06b56c7659380dbd4fd"
+      },
+      "core_version": "2.0.0",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Hayazashi Nidan Morita Shougi (Japan).srm, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Hayazashi Nidan Morita Shougi (Japan).srm"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": "The ST011 runs its own program here: the system directory held st011.program.rom and st011.data.rom (the No-Intro \"ST011 (Enhancement Chip)\" dump split at 0xC000) and the whole dump as st011.rom. The .srm is the ST011's 4 KB data RAM."
 }

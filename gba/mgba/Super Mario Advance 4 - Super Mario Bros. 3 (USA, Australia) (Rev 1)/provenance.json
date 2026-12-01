@@ -22,6 +22,21 @@
       "sha1": "368bba47f51be573db999fa2928041aad983014a"
     }
   },
+  "states": {
+    "Super Mario Advance 4 - Super Mario Bros. 3 (USA, Australia) (Rev 1).state": {
+      "size": 71774,
+      "sha1": "7a5d9202d7cbda3fa2c484fbfa20920ce8e2a522",
+      "slot": 0,
+      "frame": 6480,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 528448,
+        "sha1": "8fb5b4ee957eb377fe8ed4fce819a80b155550af"
+      },
+      "core_version": "0.11-212-7a12d6d",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

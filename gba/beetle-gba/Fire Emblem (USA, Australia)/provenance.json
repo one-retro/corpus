@@ -22,6 +22,21 @@
       "sha1": "2368b68c20b4c12e8c9e4e084fe0fd6a888fc107"
     }
   },
+  "states": {
+    "Fire Emblem (USA, Australia).state": {
+      "size": 66379,
+      "sha1": "f21d2eaeace84f5904015bc08e9e5ac239b6b6fe",
+      "slot": 0,
+      "frame": 5600,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 571450,
+        "sha1": "77a83f56dfa429365788844d98fa70ac4fdb009d"
+      },
+      "core_version": "v0.9.36 b158166",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

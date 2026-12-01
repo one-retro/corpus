@@ -22,6 +22,24 @@
       "sha1": "e763c7cf3f873d708ec3251634a87256da92c650"
     }
   },
+  "states": {
+    "SimCity (USA).state": {
+      "size": 143523,
+      "sha1": "f17efb757f73d9d6fad552675440fff3759ab916",
+      "slot": 0,
+      "frame": 4472,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 350208,
+        "sha1": "fde4b53b44db856509d62ece239f9419ee093966"
+      },
+      "core_version": "2.0.0",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except SimCity (USA).srm, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "SimCity (USA).srm"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

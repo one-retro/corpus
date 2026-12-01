@@ -26,6 +26,24 @@
       "sha1": "99b1128073fca3a64dd43d99bedfe1e60444b9c2"
     }
   },
+  "states": {
+    "Pocket Family GB (Japan) (SGB Enhanced).state": {
+      "size": 8864,
+      "sha1": "daee1954d369e589a1ec01693aca8ad3cfea22cf",
+      "slot": 0,
+      "frame": 7246,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 115988,
+        "sha1": "2937439e7235afc125ed8b16b257ec5ac665bf5f"
+      },
+      "core_version": " 115defb",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Pocket Family GB (Japan) (SGB Enhanced).rtc, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Pocket Family GB (Japan) (SGB Enhanced).rtc"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

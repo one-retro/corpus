@@ -22,6 +22,21 @@
       "sha1": "74e6af929b9b85682141eec04f97b1988fcc0806"
     }
   },
+  "states": {
+    "Legend of Zelda, The - Ocarina of Time (USA) (Rev 2).state": {
+      "size": 1496447,
+      "sha1": "c39620f5aaa973c4139ee46bdd937934bfd20871",
+      "slot": 0,
+      "frame": 3758,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 16793412,
+        "sha1": "e116ddb8d4ea2bc06b1d37d884de8aed9d4f975d"
+      },
+      "core_version": "3.0-Vulkan 15bada8",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

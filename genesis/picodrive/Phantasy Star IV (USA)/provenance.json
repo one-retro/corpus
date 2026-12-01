@@ -22,6 +22,21 @@
       "sha1": "cc538f1c95284df3ffdf9d426f21258c93f5d741"
     }
   },
+  "states": {
+    "Phantasy Star IV (USA).state": {
+      "size": 57349,
+      "sha1": "bbb7c2f6d9e78699b321d119f1ae7e8b94b0e06a",
+      "slot": 0,
+      "frame": 8226,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 679178,
+        "sha1": "1f22ca6b9e3e110da5d502e7df2301510f3437ea"
+      },
+      "core_version": "2.05-1890c29",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

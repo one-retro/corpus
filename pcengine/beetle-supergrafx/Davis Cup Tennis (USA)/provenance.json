@@ -22,6 +22,21 @@
       "sha1": "5dcfd81d4e8a4ec2069b967573ebb1665382aa40"
     }
   },
+  "states": {
+    "Davis Cup Tennis (USA).state": {
+      "size": 14867,
+      "sha1": "b9387cf19d11cd0ce8dc2b26230076880548fc91",
+      "slot": 0,
+      "frame": 2466,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 80442,
+        "sha1": "653f08137d7a7504017fa2ddfb469283fb6c4a5b"
+      },
+      "core_version": "v1.29.0 9c11dcd",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

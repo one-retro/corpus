@@ -22,6 +22,24 @@
       "sha1": "0870dbba5c10d113362c9411b1c4a5dcdf5b9408"
     }
   },
+  "states": {
+    "kof98.state": {
+      "size": 17771,
+      "sha1": "a667f6417fd482553ed054e9485cf3d42d22a985",
+      "slot": 0,
+      "frame": 2318,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 413488,
+        "sha1": "78cee12cf03f95eb3882fef632966ea3d70159ea"
+      },
+      "core_version": "v0.2.97.29 0ce3153",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except kof98.fs, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "kof98.fs"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

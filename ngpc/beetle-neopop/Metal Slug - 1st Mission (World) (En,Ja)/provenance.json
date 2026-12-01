@@ -22,6 +22,21 @@
       "sha1": "e2e3ed44e9721ddefa8ccb7553423b0d9138a726"
     }
   },
+  "states": {
+    "Metal Slug - 1st Mission (World) (En,Ja).state": {
+      "size": 8725,
+      "sha1": "2058e1cc1f68725547f2d4563198cf67b39509ed",
+      "slot": 0,
+      "frame": 3494,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 32065,
+        "sha1": "3ff073dd6ec5c5a454052272fbea92f3127bf3a3"
+      },
+      "core_version": "v1.29.0.0 a50d5ac",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

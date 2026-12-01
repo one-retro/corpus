@@ -22,6 +22,21 @@
       "sha1": "44497963377a58bf0aab285ac061aac84294f951"
     }
   },
+  "states": {
+    "Final Fantasy Adventure (USA).state": {
+      "size": 6183,
+      "sha1": "0a5d7c32faed8a661a7368217589c3c048c6d58c",
+      "slot": 0,
+      "frame": 2300,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 252682,
+        "sha1": "4c7a899dd4fda7c2d69d53a9d205134ef4c5c6ab"
+      },
+      "core_version": "1.0.5 90e2899",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

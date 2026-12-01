@@ -26,6 +26,21 @@
       "sha1": "49168d80dade44df86034e44f3424350caa85a4c"
     }
   },
+  "states": {
+    "Chrono Trigger (USA).state": {
+      "size": 114909,
+      "sha1": "8f74ab83ff568dd1aa5512d71e71c15f506d8230",
+      "slot": 0,
+      "frame": 9010,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 307461,
+        "sha1": "02828154d4ff461a6ad5375f31fc4a971d64acba"
+      },
+      "core_version": "v0.9.26 5f05e4c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": "mednafen_snes writes its own .srm (and an empty .rtc) into the save directory and exposes no save RAM through the libretro API; the core then aborts (SIGABRT) while unloading, after the files are written, so make-save.py did not file it. Filed from the run directory by work/snes/file_aborted.py."
 }

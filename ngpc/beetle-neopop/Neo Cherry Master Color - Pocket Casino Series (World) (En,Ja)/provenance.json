@@ -22,6 +22,24 @@
       "sha1": "c179316ad1ca1c7bca63e69cd819475c72fb9ddc"
     }
   },
+  "states": {
+    "Neo Cherry Master Color - Pocket Casino Series (World) (En,Ja).state": {
+      "size": 9468,
+      "sha1": "b1274a0d5a757ca09d380ebf6696e5f223bee259",
+      "slot": 0,
+      "frame": 5490,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 46673,
+        "sha1": "dd552a2e2ef7c57b4c72a1f9000b31d86d95fab5"
+      },
+      "core_version": "v1.29.0.0 a50d5ac",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Neo Cherry Master Color - Pocket Casino Series (World) (En,Ja).flash, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Neo Cherry Master Color - Pocket Casino Series (World) (En,Ja).flash"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

@@ -22,6 +22,21 @@
       "sha1": "3de15a6dc2f29c456ff588cdb2a7964b23ba4eed"
     }
   },
+  "states": {
+    "Golf - US Course (Japan) (DV 2) (Disk Writer).state": {
+      "size": 26069,
+      "sha1": "28e724087bfe86a98d7a5952a48d27c0d3e2abf0",
+      "slot": 0,
+      "frame": 6754,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 178214,
+        "sha1": "f3e091fdf0a989163e4631fc0b2f2aa9e4f008da"
+      },
+      "core_version": "(SVN) e0f3086",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": "runner: work/nes/runner/retro-run (tools/retro-run with RetroArch's init order and a disk control interface)"
 }

@@ -26,6 +26,25 @@
       "sha1": "145d1e50220253b58c4322ca15373cfd1ae0b8e9"
     }
   },
+  "states": {
+    "Pokemon - Crystal Version (USA, Europe) (Rev 1).state": {
+      "size": 7365,
+      "sha1": "0f43f3be91ee95246316807143f1f443cfde8540",
+      "slot": 0,
+      "frame": 8968,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 202816,
+        "sha1": "9d98746570bed2b4c0e1da2f0ffe928d0011303a"
+      },
+      "core_version": "0.11-212-7a12d6d",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Pokemon - Crystal Version (USA, Europe) (Rev 1).rtc, Pokemon - Crystal Version (USA, Europe) (Rev 1).srm, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Pokemon - Crystal Version (USA, Europe) (Rev 1).rtc",
+        "Pokemon - Crystal Version (USA, Europe) (Rev 1).srm"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

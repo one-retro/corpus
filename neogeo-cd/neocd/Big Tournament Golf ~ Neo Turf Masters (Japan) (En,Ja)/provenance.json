@@ -29,6 +29,21 @@
       "sha1": "cb11bccaee6150345ee9f08148d80fce12bd0b16"
     }
   },
+  "states": {
+    "Big Tournament Golf ~ Neo Turf Masters (Japan) (En,Ja).state": {
+      "size": 374333,
+      "sha1": "de255db3acfb487ef4d9fd427a0394a5d46f1684",
+      "slot": 0,
+      "frame": 3384,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 8231939,
+        "sha1": "252a26461698f8f2816061e49511acf8c572ec50"
+      },
+      "core_version": "2022 b1e04c7",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-20",
   "note": null
 }

@@ -22,6 +22,21 @@
       "sha1": "a551d75d8b0f9444ef289e6e40b2c219e1ab03b0"
     }
   },
+  "states": {
+    "Chew-Man-Fu (USA).state": {
+      "size": 14346,
+      "sha1": "b0dd283ea920f420e2a21e29a5869b9bb0d2464b",
+      "slot": 0,
+      "frame": 1380,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 80586,
+        "sha1": "d0ad41d92805359937827072f346c313a7e558ed"
+      },
+      "core_version": "v1.31.0.0",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

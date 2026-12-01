@@ -25,6 +25,21 @@
       "sha1": "5c5caf22c8d50770290aa5596c38eb38607740db"
     }
   },
+  "states": {
+    "penny_the_pumpkin-37.p8.state": {
+      "size": 33560,
+      "sha1": "2dfece594bf822b3ddd0c89e1852a684ecf4a75f",
+      "slot": 0,
+      "frame": 868,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 1132612,
+        "sha1": "07018999d051f83fb83943cf79a119e0c01155c3"
+      },
+      "core_version": "0.0.2.20a",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null,
   "built_from": {

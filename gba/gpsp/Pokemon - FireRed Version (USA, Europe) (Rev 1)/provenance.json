@@ -22,6 +22,21 @@
       "sha1": "d920013036fba1c8d05d5872ddb438d7e6afef90"
     }
   },
+  "states": {
+    "Pokemon - FireRed Version (USA, Europe) (Rev 1).state": {
+      "size": 21894,
+      "sha1": "fed985e8d24ae5f5c2e94435b24a908eb267919b",
+      "slot": 0,
+      "frame": 9966,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 425984,
+        "sha1": "141c74381850dd90a80074eae6b80c2585180c16"
+      },
+      "core_version": "v1.1.0-5819380",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

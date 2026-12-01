@@ -22,6 +22,21 @@
       "sha1": "c04450e959e2df4cac1c52b7fad7f8ec0f6c33c5"
     }
   },
+  "states": {
+    "Pebble Beach no Hatou New - Tournament Edition (Japan).state": {
+      "size": 88275,
+      "sha1": "089609b6f9e88ba5c3a16ac755513180e7635411",
+      "slot": 0,
+      "frame": 2552,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 358643,
+        "sha1": "b9d918bd9e47cce0c6bfa1eea071832db155714b"
+      },
+      "core_version": "106",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

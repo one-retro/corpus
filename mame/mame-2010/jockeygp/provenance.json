@@ -34,6 +34,24 @@
       "sha1": "479a3e9d73b97f35f6282fc00313ee977c81a0ae"
     }
   },
+  "states": {
+    "jockeygp.state": {
+      "size": 25524,
+      "sha1": "ca3c97901c4055de34d8d140e93d010f5f82eea6",
+      "slot": 0,
+      "frame": 5472,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 357381,
+        "sha1": "7ea49515089101ef3eeb62182275d294210e6b14"
+      },
+      "core_version": "0.139 9c8fd09",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except mame2010/nvram/jockeygp.nv, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "mame2010/nvram/jockeygp.nv"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": "MAME 2010 saves only the first 8 KiB of the MVS backup RAM and not the cartridge's 8 KiB RAM. The credits survive the soft reset in the proof, not a real power cycle."
 }

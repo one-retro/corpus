@@ -22,6 +22,21 @@
       "sha1": "980757748ebdda8f998b67ef7a5f4f0f5baf0593"
     }
   },
+  "states": {
+    "Magical Drop Pocket (USA, Europe).state": {
+      "size": 6689,
+      "sha1": "bb194ff14626bbdd4b29a83c219de264dc214501",
+      "slot": 0,
+      "frame": 4382,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 51848,
+        "sha1": "894b9eebc064033351adb465a417539dd72812f6"
+      },
+      "core_version": "v2.16 c660d9a",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

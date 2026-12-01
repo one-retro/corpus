@@ -22,6 +22,21 @@
       "sha1": "c3572c80af31e1160e1d5a8ef6ec20ec9be3316f"
     }
   },
+  "states": {
+    "Chrono Trigger (USA).state": {
+      "size": 112890,
+      "sha1": "223acd9c43ce6dcda73ebc69bfffcd0599edda16",
+      "slot": 0,
+      "frame": 9010,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 564544,
+        "sha1": "34ca220c25a0be7d1e056dd48f5f3f828a7f61d4"
+      },
+      "core_version": "v1.36 a79dfe9",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

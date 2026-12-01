@@ -22,6 +22,24 @@
       "sha1": "73d104b0d775533d1143203dddf54369d1c3c4d0"
     }
   },
+  "states": {
+    "Chrono Trigger (USA).state": {
+      "size": 112488,
+      "sha1": "f0c3ceb0cb376aefb02bf13b87654916daa33769",
+      "slot": 0,
+      "frame": 9010,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 355957,
+        "sha1": "d0bce213d60bdc54537a2922f80428c67a545640"
+      },
+      "core_version": "10.6",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Chrono Trigger (USA).srm, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Chrono Trigger (USA).srm"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

@@ -22,6 +22,24 @@
       "sha1": "51693d167bbe3e645cca698b454104db96986180"
     }
   },
+  "states": {
+    "Pocket Camera (Japan) (Rev 1) (SGB Enhanced).state": {
+      "size": 12454,
+      "sha1": "22d9731578ddc83583b7c76a8a57607472706e9c",
+      "slot": 0,
+      "frame": 1610,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 252682,
+        "sha1": "55d10a5d6cf98a1890b6be97de2dd123b5bd2f9e"
+      },
+      "core_version": "1.0.5 90e2899",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Pocket Camera (Japan) (Rev 1) (SGB Enhanced).srm, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Pocket Camera (Japan) (Rev 1) (SGB Enhanced).srm"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

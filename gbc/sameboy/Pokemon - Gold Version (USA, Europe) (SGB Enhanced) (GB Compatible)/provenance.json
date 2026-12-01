@@ -26,6 +26,25 @@
       "sha1": "806231b91357c52ad7e9d43c8e87d19fbea5b7ba"
     }
   },
+  "states": {
+    "Pokemon - Gold Version (USA, Europe) (SGB Enhanced) (GB Compatible).state": {
+      "size": 27015,
+      "sha1": "b8ea516dfb0f2219ae89930f9c81cd1673b5a56f",
+      "slot": 0,
+      "frame": 8712,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 252682,
+        "sha1": "130931dab69f2046fc9b25bcb0025be4632e728e"
+      },
+      "core_version": "1.0.5 90e2899",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Pokemon - Gold Version (USA, Europe) (SGB Enhanced) (GB Compatible).rtc, Pokemon - Gold Version (USA, Europe) (SGB Enhanced) (GB Compatible).srm, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Pokemon - Gold Version (USA, Europe) (SGB Enhanced) (GB Compatible).rtc",
+        "Pokemon - Gold Version (USA, Europe) (SGB Enhanced) (GB Compatible).srm"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

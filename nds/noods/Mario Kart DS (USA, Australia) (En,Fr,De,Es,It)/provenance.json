@@ -22,6 +22,21 @@
       "sha1": "ea19283c3fc39926254121f5b899816d8ab513a9"
     }
   },
+  "states": {
+    "Mario Kart DS (USA, Australia) (En,Fr,De,Es,It).state": {
+      "size": 1831359,
+      "sha1": "4e094afa429bdd3c1a919e4322840103eac630ed",
+      "slot": 0,
+      "frame": 4450,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 8388608,
+        "sha1": "d590c4ed7def2b76ba78ddb7da95744474f2ffa6"
+      },
+      "core_version": "9a26653",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

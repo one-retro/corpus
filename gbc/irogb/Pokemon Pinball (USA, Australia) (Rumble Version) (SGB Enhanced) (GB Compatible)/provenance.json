@@ -22,6 +22,21 @@
       "sha1": "3db127a34dbebe3ff5713d7dda893f1f06041bf0"
     }
   },
+  "states": {
+    "Pokemon Pinball (USA, Australia) (Rumble Version) (SGB Enhanced) (GB Compatible).state": {
+      "size": 31769,
+      "sha1": "085b15176e23caebbf193482550c314cfe8d4a7d",
+      "slot": 0,
+      "frame": 2132,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 60301,
+        "sha1": "aacc58105bb4c3aa60f878898b19e92fa85b1e67"
+      },
+      "core_version": "v1.0.0",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

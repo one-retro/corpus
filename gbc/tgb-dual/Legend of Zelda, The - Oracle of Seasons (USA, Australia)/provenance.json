@@ -26,6 +26,21 @@
       "sha1": "1a85983bc7313ee633a05e319d75b5daddf09390"
     }
   },
+  "states": {
+    "Legend of Zelda, The - Oracle of Seasons (USA, Australia).state": {
+      "size": 8460,
+      "sha1": "22cd7a0cb55c827e96369f604383905e57b98d0c",
+      "slot": 0,
+      "frame": 1494,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 60667,
+        "sha1": "00434c15ea704dc22203473b7281a0666f038a64"
+      },
+      "core_version": "v0.8.3 0392c9c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

@@ -26,6 +26,24 @@
       "sha1": "821dd6d67e77e9b3b3f31d8c4f2bdc3b17c90e02"
     }
   },
+  "states": {
+    "Robopon - Sun Version (USA) (SGB Enhanced) (GB Compatible).state": {
+      "size": 27434,
+      "sha1": "11abbf94b1a09246669e32f9d21e86d1cc4b1135",
+      "slot": 0,
+      "frame": 15932,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 278470,
+        "sha1": "d06967781ad03cfc5443edcd9012235de32eba19"
+      },
+      "core_version": "3.8.23",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Robopon - Sun Version (USA) (SGB Enhanced) (GB Compatible).rtc, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Robopon - Sun Version (USA) (SGB Enhanced) (GB Compatible).rtc"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

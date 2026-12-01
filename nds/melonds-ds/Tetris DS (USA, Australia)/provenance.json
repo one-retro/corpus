@@ -22,6 +22,24 @@
       "sha1": "37a985d5e4b7f1257e49520701d93e0a0cbcf6ed"
     }
   },
+  "states": {
+    "Tetris DS (USA, Australia).state": {
+      "size": 993513,
+      "sha1": "4259e27b52bf77547d6084e0fb27f9b1d240a591",
+      "slot": 0,
+      "frame": 7508,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 19228045,
+        "sha1": "259005baba29f580dfa465375153d333d9f3ef7a"
+      },
+      "core_version": "1.4.0",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Tetris DS (USA, Australia).srm, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Tetris DS (USA, Australia).srm"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

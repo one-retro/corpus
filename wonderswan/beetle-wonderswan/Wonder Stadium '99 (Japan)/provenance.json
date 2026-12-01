@@ -22,6 +22,21 @@
       "sha1": "5af24ed57c82c1e60eaec9a90ea247943bfc1643"
     }
   },
+  "states": {
+    "Wonder Stadium '99 (Japan).state": {
+      "size": 6591,
+      "sha1": "6563229e16cd36a6fced4363926ed14116611f5d",
+      "slot": 0,
+      "frame": 4452,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 95124,
+        "sha1": "42023951e0c8f54f37084e505dcb6d904ac72824"
+      },
+      "core_version": "v0.9.35.1 4b01295",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

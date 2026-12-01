@@ -22,6 +22,24 @@
       "sha1": "5ccd5b853494afc008f8b35b63826eb2f04dda00"
     }
   },
+  "states": {
+    "Mario Kart DS (USA, Australia) (En,Fr,De,Es,It).state": {
+      "size": 1852381,
+      "sha1": "6256d8ebd66c4c3bc9738da2289481ceaa61b942",
+      "slot": 0,
+      "frame": 4450,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 12582912,
+        "sha1": "6098fb50bd7e47abd4688fef4fbefe32752b5637"
+      },
+      "core_version": "git 95b4d79",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Mario Kart DS (USA, Australia) (En,Fr,De,Es,It).dsv, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Mario Kart DS (USA, Australia) (En,Fr,De,Es,It).dsv"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

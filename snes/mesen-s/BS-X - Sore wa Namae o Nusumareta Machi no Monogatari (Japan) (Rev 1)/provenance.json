@@ -27,6 +27,24 @@
       "sha1": "593cb9b57c803454c9e7624e6f8081522e07014c"
     }
   },
+  "states": {
+    "BS-X - Sore wa Namae o Nusumareta Machi no Monogatari (Japan) (Rev 1).state": {
+      "size": 628798,
+      "sha1": "c436e6683ad5aece02bb4561c800e13249a0b8ea",
+      "slot": 0,
+      "frame": 7520,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 877568,
+        "sha1": "f14c2a8fe78f2345922012d989800ce9d7defffd"
+      },
+      "core_version": "2.0.0",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except BsxBios.srm, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "BsxBios.srm"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

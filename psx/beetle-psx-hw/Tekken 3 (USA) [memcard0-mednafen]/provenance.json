@@ -22,6 +22,21 @@
       "sha1": "0178af1978943481982d07fd830d2e027ca8d004"
     }
   },
+  "states": {
+    "Tekken 3 (USA).state": {
+      "size": 1012818,
+      "sha1": "31ee5e1494cff24940319cce8f1b9acc253ed068",
+      "slot": 0,
+      "frame": 7302,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 16777216,
+        "sha1": "6627cf68b85e35bd12e748f5e48905e93050591c"
+      },
+      "core_version": "0.9.44.1 fb70b69",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": "option variant: beetle_psx_hw_use_mednafen_memcard0_method = mednafen"
 }

@@ -26,6 +26,21 @@
       "sha1": "9fb7c0de46fa40f530581be90b2c6ff4bf6b0955"
     }
   },
+  "states": {
+    "Street Fighter Alpha 3 (USA).state": {
+      "size": 1744060,
+      "sha1": "55e3758e72c71af6bfd0f44b213a66bc3168b392",
+      "slot": 0,
+      "frame": 9294,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 4456448,
+        "sha1": "59c18820070711349d36e3c6737615818eaade54"
+      },
+      "core_version": "r26 c38f29f",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": "option variant: pcsx_rearmed_memcard1 = libretro;pcsx_rearmed_memcard2 = shared"
 }

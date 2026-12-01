@@ -22,6 +22,21 @@
       "sha1": "112004bd654c1921b7fe74e38b8d0bec1c623f19"
     }
   },
+  "states": {
+    "Monopoly (USA, Europe) (Rev A).state": {
+      "size": 16264,
+      "sha1": "2db6acbc5743e23221583e818d4eb7d110393c4d",
+      "slot": 0,
+      "frame": 4180,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 95389,
+        "sha1": "9e2cf1d833c2554ee99c12c992c275297008c543"
+      },
+      "core_version": "1.8 ebb3fe1",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": "Per-core script: this core powers cart RAM on as zeros, which Monopoly takes for a saved game (PLAY SAVED GAME / PLAY NEW GAME, and an extra PLAY SAVED GAME line in MORE OPTIONS)."
 }

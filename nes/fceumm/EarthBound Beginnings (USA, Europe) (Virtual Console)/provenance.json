@@ -22,6 +22,21 @@
       "sha1": "9633e688cd6bf3fe2f0c77518857e70939b485ec"
     }
   },
+  "states": {
+    "EarthBound Beginnings (USA, Europe) (Virtual Console).state": {
+      "size": 3326,
+      "sha1": "152ed9f110fe0811a21c0337da552bfa597f49e6",
+      "slot": 0,
+      "frame": 7050,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 13837,
+        "sha1": "30c22665527ace944732a140f33181c71776e042"
+      },
+      "core_version": "(SVN) e0f3086",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": "runner: work/nes/runner/retro-run (tools/retro-run with RetroArch's init order and a disk control interface)"
 }

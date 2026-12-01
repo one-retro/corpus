@@ -22,6 +22,21 @@
       "sha1": "7921749e1b206581bea206801017e1422656ff62"
     }
   },
+  "states": {
+    "Dragon Warrior (USA) (Rev 1).state": {
+      "size": 1339,
+      "sha1": "03d589ac036368dd571303ff79ee9fc529195716",
+      "slot": 0,
+      "frame": 3724,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 13804,
+        "sha1": "f2c1e228dc210b2bc29ecb20cbd8632d37c0b828"
+      },
+      "core_version": "(SVN) e0f3086",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": "runner: work/nes/runner/retro-run (tools/retro-run with RetroArch's init order and a disk control interface)"
 }

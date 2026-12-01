@@ -22,6 +22,21 @@
       "sha1": "ba217dd869aa33f8e28a1cd2ae8f43da63a0fb82"
     }
   },
+  "states": {
+    "Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (Collector's Edition).state": {
+      "size": 31105,
+      "sha1": "ad256c2bc0b65bc11f843dd077bb5371401f1133",
+      "slot": 0,
+      "frame": 3224,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 102400,
+        "sha1": "6f42fa37ec1cf9c8dc5e8f5d7576cc50159c1daa"
+      },
+      "core_version": "0.9.9",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": "runner: work/nes/runner/retro-run (tools/retro-run with RetroArch's init order and a disk control interface)"
 }

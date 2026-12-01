@@ -26,6 +26,24 @@
       "sha1": "ec7a6096e64939a6cbdaa48ee5f408aed6013840"
     }
   },
+  "states": {
+    "jockeygp.state": {
+      "size": 27471,
+      "sha1": "3c49e8d9b67773af162698a284711b42b4f4d511",
+      "slot": 0,
+      "frame": 5472,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 424011,
+        "sha1": "6b3834ae898907acf14a9aae857fc0f519d8a61c"
+      },
+      "core_version": "v1.0.0.03  GIT20acf9f",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except fbneo/jockeygp.fs, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "fbneo/jockeygp.fs"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": "jockeygp.fs is 73728 bytes: 64 KiB MVS backup RAM + the cartridge's 8 KiB RAM. The game does not use the card; jockeygp.memcard is the unformatted 128 KiB card region (all zero)."
 }

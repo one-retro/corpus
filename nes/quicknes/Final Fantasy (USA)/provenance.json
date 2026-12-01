@@ -22,6 +22,21 @@
       "sha1": "554e34e6c0cf5e16307b5ef3f070833c0f7a6ffe"
     }
   },
+  "states": {
+    "Final Fantasy (USA).state": {
+      "size": 6177,
+      "sha1": "badc391763ce54793391891880d57da5fe5eddde",
+      "slot": 0,
+      "frame": 3934,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 20998,
+        "sha1": "14bdf7f89d3ff206ba77f172401c310dabc537fa"
+      },
+      "core_version": "1.0-WIP 26bb785",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": "runner: work/nes/runner/retro-run (tools/retro-run with RetroArch's init order and a disk control interface)"
 }

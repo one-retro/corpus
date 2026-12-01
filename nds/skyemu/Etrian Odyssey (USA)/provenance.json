@@ -26,6 +26,24 @@
       "sha1": "0f7b0051400ade8494ad9b7fc9a950eb54b60222"
     }
   },
+  "states": {
+    "Etrian Odyssey (USA).state": {
+      "size": 1228921,
+      "sha1": "22d033dcd61d0c786d5701bfdd1bb8ba2fea89f5",
+      "slot": 0,
+      "frame": 15616,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 5716304,
+        "sha1": "b1bd57873333c4637e7d8538758d730a34a0285e"
+      },
+      "core_version": "adacd0788964ed89f5c43dcbc1f3cc26deec996c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Etrian Odyssey (USA).rtc, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Etrian Odyssey (USA).rtc"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

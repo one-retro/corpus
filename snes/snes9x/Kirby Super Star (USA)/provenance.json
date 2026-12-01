@@ -22,6 +22,21 @@
       "sha1": "4e1bf005e0350cf5c15302f4dc350bd311ce982b"
     }
   },
+  "states": {
+    "Kirby Super Star (USA).state": {
+      "size": 107063,
+      "sha1": "31f08f89a7a01f9b582e87a0ca869da8d476e951",
+      "slot": 0,
+      "frame": 7504,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 823505,
+        "sha1": "b126fb09d945ca875ed87aff43aaedd89a4d3ee7"
+      },
+      "core_version": "1.63 fae2fea",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

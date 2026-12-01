@@ -49,6 +49,25 @@
       "sha1": "cd719bc12d7fa82aae767c0b5b7b0d5b9900170a"
     }
   },
+  "states": {
+    "Ratchet & Clank - Going Commando (USA).state": {
+      "size": 8479723,
+      "sha1": "f860c95b4245cb1eeea07ae78220bfac39b110e0",
+      "slot": 0,
+      "frame": 4540,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 41943040,
+        "sha1": "013ea5da0225c9afa5cad06a832fbcf090f3f04f"
+      },
+      "core_version": "0.77-17-g1f27232",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except home/Documents/Play Data Files/vfs/mc0/BASCUS-97268RATCHET/BASCUS-97268RATCHET, home/Documents/Play Data Files/vfs/mc0/BASCUS-97268RATCHET/save0.bin, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "home/Documents/Play Data Files/vfs/mc0/BASCUS-97268RATCHET/BASCUS-97268RATCHET",
+        "home/Documents/Play Data Files/vfs/mc0/BASCUS-97268RATCHET/save0.bin"
+      ]
+    }
+  },
   "also_written_not_filed": [
     "home/Documents/Play Data Files/config.xml"
   ],

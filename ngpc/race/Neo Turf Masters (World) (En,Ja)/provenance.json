@@ -22,6 +22,21 @@
       "sha1": "45fb8da63b8e108f72f5015c296370f3442386e5"
     }
   },
+  "states": {
+    "Neo Turf Masters (World) (En,Ja).state": {
+      "size": 12632,
+      "sha1": "c9a4043d1235ae9ae38c078e26755a5a85e736b5",
+      "slot": 0,
+      "frame": 5234,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 51848,
+        "sha1": "2d94ac7632b94e99b81e02497d5ecbee615cc0be"
+      },
+      "core_version": "v2.16 c660d9a",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

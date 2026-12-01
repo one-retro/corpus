@@ -23,6 +23,21 @@
       "sha1": "dba22273c74597b9d3f4d777a96a25d22d8ffa46"
     }
   },
+  "states": {
+    "Micro Machines - Military (Europe) (J-Cart).state": {
+      "size": 47317,
+      "sha1": "e439b1de4a9e008e0a7cb909443e31513f48c659",
+      "slot": 0,
+      "frame": 5046,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 679184,
+        "sha1": "725b240d057c5b3088277666ce08c4fd1fe67a5c"
+      },
+      "core_version": "2.05-1890c29",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

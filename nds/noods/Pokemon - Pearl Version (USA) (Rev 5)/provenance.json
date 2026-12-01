@@ -22,6 +22,24 @@
       "sha1": "3512804da7e7ef4302fca9df637e093f54dc2d61"
     }
   },
+  "states": {
+    "Pokemon - Pearl Version (USA) (Rev 5).state": {
+      "size": 1603136,
+      "sha1": "b1185e0b6d8925e56c33d1da885c7f095024edd2",
+      "slot": 0,
+      "frame": 16806,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 8388608,
+        "sha1": "ad12a37202f6c939f7629a758a32b1696079f741"
+      },
+      "core_version": "9a26653",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Pokemon - Pearl Version (USA) (Rev 5).sav, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Pokemon - Pearl Version (USA) (Rev 5).sav"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

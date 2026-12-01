@@ -29,6 +29,21 @@
       "sha1": "4ea9450999d05a9e7b334fc5fdb478382f85f240"
     }
   },
+  "states": {
+    "Galaxy Fight - Universal Warriors (Japan) (En,Ja,Es).state": {
+      "size": 378054,
+      "sha1": "2b2dbe47b15c2aec5774249af342bcb530191379",
+      "slot": 0,
+      "frame": 3384,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 8231939,
+        "sha1": "95438ff1935075c81503b4422f4d2f71ae9a3570"
+      },
+      "core_version": "2022 b1e04c7",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-20",
   "note": null
 }

@@ -22,6 +22,21 @@
       "sha1": "b493955fea4509274aa845e6e19c308c80d42f32"
     }
   },
+  "states": {
+    "Pokemon - Emerald Version (USA, Europe).state": {
+      "size": 15736,
+      "sha1": "e31c36bd1f38b39425ad54cbe0d5c821dd8db412",
+      "slot": 0,
+      "frame": 12326,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 528448,
+        "sha1": "471ec60d6e8df1dadf382c0f11047a55cecd9196"
+      },
+      "core_version": "0.11-212-7a12d6d",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

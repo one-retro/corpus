@@ -26,6 +26,24 @@
       "sha1": "b38987aa3c45a12371b0bb011c9c2238535404e2"
     }
   },
+  "states": {
+    "Pokemon - FireRed Version (USA, Europe) (Rev 1).state": {
+      "size": 22120,
+      "sha1": "db77d35b346ee49d838ce06437982e98b227d5af",
+      "slot": 0,
+      "frame": 9966,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 581832,
+        "sha1": "af12150d21294e50d531afceebb8eebbee354048"
+      },
+      "core_version": "adacd0788964ed89f5c43dcbc1f3cc26deec996c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Pokemon - FireRed Version (USA, Europe) (Rev 1).rtc, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Pokemon - FireRed Version (USA, Europe) (Rev 1).rtc"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

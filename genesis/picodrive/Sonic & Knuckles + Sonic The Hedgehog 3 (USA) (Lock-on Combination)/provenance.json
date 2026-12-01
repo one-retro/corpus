@@ -22,6 +22,21 @@
       "sha1": "0ee18c2b985b8a3d234a57c55f9d5f78eca97071"
     }
   },
+  "states": {
+    "Sonic & Knuckles + Sonic The Hedgehog 3 (USA) (Lock-on Combination).state": {
+      "size": 63683,
+      "sha1": "6137b54a7195be972c355b5259057f62595c4768",
+      "slot": 0,
+      "frame": 2220,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 679178,
+        "sha1": "c9dd9d3ab1629f541c6cd1c8a7864e0923c7e563"
+      },
+      "core_version": "2.05-1890c29",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

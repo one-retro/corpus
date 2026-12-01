@@ -29,6 +29,21 @@
       "sha1": "44398a2a700a7abe124e072904c53dab722ca8d9"
     }
   },
+  "states": {
+    "Stakes Winner - GI Kanzen Seiha e no Michi (Japan).state": {
+      "size": 367720,
+      "sha1": "6462c88b215bfef7b991b0a2dbf6b821e2e04a25",
+      "slot": 0,
+      "frame": 17720,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 8231939,
+        "sha1": "0e3bff89f7fdb7da19f521b0ca797bbe3fd3ca42"
+      },
+      "core_version": "2022 b1e04c7",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-21",
   "note": null
 }

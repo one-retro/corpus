@@ -23,6 +23,21 @@
       "sha1": "b6a4d3911d1857e7bb522602cf685cc903f3c7d5"
     }
   },
+  "states": {
+    "Pac-Man - Championship Edition (USA, Europe) (Namco Museum Archives Vol 1).state": {
+      "size": 2346,
+      "sha1": "694a54439ed6c03fe726aaad9a29353615ad3019",
+      "slot": 0,
+      "frame": 12488,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 13803,
+        "sha1": "30541544145f4ed15d8e63c606fd937d19ce9600"
+      },
+      "core_version": "2.0.0 f1e02d1",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

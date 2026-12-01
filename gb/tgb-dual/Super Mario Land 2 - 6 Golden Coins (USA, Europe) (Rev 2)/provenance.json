@@ -26,6 +26,21 @@
       "sha1": "97bf237c6958f67d0d9eba6cbd44485f47f1865f"
     }
   },
+  "states": {
+    "Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 2).state": {
+      "size": 6758,
+      "sha1": "3cfccb49c94732848b88ec1a159565f59d04c9ab",
+      "slot": 0,
+      "frame": 1068,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 27899,
+        "sha1": "294a6c75c54117664f9f979fdb339342d8e3279b"
+      },
+      "core_version": "v0.8.3 0392c9c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

@@ -26,6 +26,24 @@
       "sha1": "67d3cdc07fcf73b5b16684d558b6ea44210728c2"
     }
   },
+  "states": {
+    "lbowling.state": {
+      "size": 23158,
+      "sha1": "1ca48f81292c6f2cfef570aeb53ccc5a576d1b43",
+      "slot": 0,
+      "frame": 8714,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 222757,
+        "sha1": "168a12bcf261acd8e3993b5178e6b238475c54d3"
+      },
+      "core_version": "0.5.0",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except lbowling.nv, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "lbowling.nv"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

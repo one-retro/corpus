@@ -26,6 +26,24 @@
       "sha1": "1ea1187e1cc11fb8ad378f179b6ae1785274019b"
     }
   },
+  "states": {
+    "Pokemon - Emerald Version (USA, Europe).state": {
+      "size": 16041,
+      "sha1": "35e589bbe3b3e4ac8cf18916a4b92fb735c5c827",
+      "slot": 0,
+      "frame": 12326,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 581832,
+        "sha1": "9e550f0a8d6fafab221c33f318b4e5092b6051da"
+      },
+      "core_version": "adacd0788964ed89f5c43dcbc1f3cc26deec996c",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Pokemon - Emerald Version (USA, Europe).rtc, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Pokemon - Emerald Version (USA, Europe).rtc"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

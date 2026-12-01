@@ -22,6 +22,21 @@
       "sha1": "59b889753fca79e1af25abafead6e442eb9d24a9"
     }
   },
+  "states": {
+    "Bomberman (USA).state": {
+      "size": 1232598,
+      "sha1": "1e40c63175acdfdc987a59e843a79f9ff41a7542",
+      "slot": 0,
+      "frame": 9930,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 6518997,
+        "sha1": "8028721afc157a0908e9f397e22c3e721cefe91c"
+      },
+      "core_version": "0.9.3 4081e83",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

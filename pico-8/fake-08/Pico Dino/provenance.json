@@ -25,6 +25,24 @@
       "sha1": "f8abbb723726bc298bb0a5f5e8c22903612ebf3b"
     }
   },
+  "states": {
+    "picodino-2.p8.state": {
+      "size": 5271,
+      "sha1": "f26e00fbaba688a6b25fcec30b4329f81d53a84e",
+      "slot": 0,
+      "frame": 1106,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 1132612,
+        "sha1": "15d5f1144546985e46cb2912f917880ee34a955b"
+      },
+      "core_version": "0.0.2.20a",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except cdata/yolwoocle_picodino_1.p8d.txt, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "cdata/yolwoocle_picodino_1.p8d.txt"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null,
   "built_from": {

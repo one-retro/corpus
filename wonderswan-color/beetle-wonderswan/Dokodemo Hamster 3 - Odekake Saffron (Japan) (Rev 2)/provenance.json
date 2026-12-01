@@ -22,6 +22,24 @@
       "sha1": "82e539f86bcb9ae08c5ef43bc26dc0eef60543ae"
     }
   },
+  "states": {
+    "Dokodemo Hamster 3 - Odekake Saffron (Japan) (Rev 2).state": {
+      "size": 8275,
+      "sha1": "424e7861b72573c83bbdc795faac1ecab53a3d27",
+      "slot": 0,
+      "frame": 5936,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 119700,
+        "sha1": "a47e3ea689e3c630aef26cfc625be8258641b628"
+      },
+      "core_version": "v0.9.35.1 4b01295",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Dokodemo Hamster 3 - Odekake Saffron (Japan) (Rev 2).srm, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Dokodemo Hamster 3 - Odekake Saffron (Japan) (Rev 2).srm"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

@@ -22,6 +22,21 @@
       "sha1": "af7270c9c1b103dc0e511372fab0c123f1356a63"
     }
   },
+  "states": {
+    "Super Tetris 3 (Japan) (En).state": {
+      "size": 90493,
+      "sha1": "10a6aae607981f04e223230042c1a0ba2ee13d2a",
+      "slot": 0,
+      "frame": 2362,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 284279,
+        "sha1": "467f68580ede6763c24dac0cd999e41f8b00a7b4"
+      },
+      "core_version": "115",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

@@ -29,6 +29,21 @@
       "sha1": "a05a00a942737c6d5ff44e9a726f766f729eeda4"
     }
   },
+  "states": {
+    "Baseball Stars 2 (Japan) (En,Ja).state": {
+      "size": 367282,
+      "sha1": "2b1ac3e8f0e9fe419732c868063db3276d3d06f6",
+      "slot": 0,
+      "frame": 14478,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 8231939,
+        "sha1": "8de3d67b5a8c4fdf33fa83b59c6b2bd9cf62f659"
+      },
+      "core_version": "2022 b1e04c7",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-20",
   "note": null
 }

@@ -26,6 +26,24 @@
       "sha1": "642cd6ba65630bbc7c2b0eee8126ce43fd3f56d2"
     }
   },
+  "states": {
+    "Itsudemo! Nyan to Wonderful (Japan) (SGB Enhanced).state": {
+      "size": 7691,
+      "sha1": "6ede2b276d87c0684220212598dac9b44f63c4c3",
+      "slot": 0,
+      "frame": 2224,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 202816,
+        "sha1": "1bda8fe80c37b65e1c12bd3a2522b48d9c4c4c8a"
+      },
+      "core_version": "0.11-212-7a12d6d",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except Itsudemo! Nyan to Wonderful (Japan) (SGB Enhanced).rtc, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "Itsudemo! Nyan to Wonderful (Japan) (SGB Enhanced).rtc"
+      ]
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

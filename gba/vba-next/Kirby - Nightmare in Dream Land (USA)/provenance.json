@@ -22,6 +22,21 @@
       "sha1": "801f62fbafb38b9c63719d81389db6681a720324"
     }
   },
+  "states": {
+    "Kirby - Nightmare in Dream Land (USA).state": {
+      "size": 35582,
+      "sha1": "8c522e9d00b6f0d63b3bd0f8cc835cdffd600711",
+      "slot": 0,
+      "frame": 4662,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 569336,
+        "sha1": "7a1c98b53d8a52e14e2f2719befce509174e455a"
+      },
+      "core_version": "v1.0.2",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

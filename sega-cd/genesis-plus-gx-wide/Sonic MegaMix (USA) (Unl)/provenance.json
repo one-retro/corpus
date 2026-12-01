@@ -26,6 +26,21 @@
       "sha1": "7e65a0c44217cb6284a3916478110840b4f481e0"
     }
   },
+  "states": {
+    "Sonic MegaMix (USA) (Unl).state": {
+      "size": 417578,
+      "sha1": "af8ee9359d436519c9afb5523b0723f32a493a39",
+      "slot": 0,
+      "frame": 4324,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 1036288,
+        "sha1": "d2eb60c45a9420765fed207bb3ce47e54f56caec"
+      },
+      "core_version": "v1.7.4 b7ad005",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

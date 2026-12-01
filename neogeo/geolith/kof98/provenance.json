@@ -26,6 +26,24 @@
       "sha1": "9260d3d8f2d16ca3933e2c25d0a66f8776ab51a7"
     }
   },
+  "states": {
+    "kof98.state": {
+      "size": 19024,
+      "sha1": "5f074d00c755a34a4b24edc4803d2c3f178ecf12",
+      "slot": 0,
+      "frame": 2318,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 222757,
+        "sha1": "622f1f0349d83e576d642e05b95d832398a2d333"
+      },
+      "core_version": "0.5.0",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except kof98.nv, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "kof98.nv"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": "kof98.mcr is Geolith's blank pre-formatted 2 KiB card (no saves); the soft DIPs are in kof98.nv."
 }

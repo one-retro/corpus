@@ -26,6 +26,24 @@
       "sha1": "a8fe40786fc79779a763413024f6e2cec687358e"
     }
   },
+  "states": {
+    "pbobblen.state": {
+      "size": 39156,
+      "sha1": "09ab03db9fa14b21c3469813a3a8d2b75fb28d3e",
+      "slot": 0,
+      "frame": 12624,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 415819,
+        "sha1": "b72c54c9caf801f21a0e0d3a2e5c3e80e4310ee4"
+      },
+      "core_version": "v1.0.0.03  GIT20acf9f",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical except fbneo/pbobblen.fs, which also differed between two replays: they follow the host clock. The state is the one this play ends on, with the replay's clock in it",
+      "host_clock_files": [
+        "fbneo/pbobblen.fs"
+      ]
+    }
+  },
   "created": "2026-11-04",
   "note": null
 }

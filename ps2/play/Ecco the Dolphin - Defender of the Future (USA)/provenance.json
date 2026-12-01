@@ -57,6 +57,21 @@
       "sha1": "e9eb016ddc9fc0bf09bb4e576abc27718de33e70"
     }
   },
+  "states": {
+    "Ecco the Dolphin - Defender of the Future (USA).state": {
+      "size": 8245712,
+      "sha1": "5085ab979bd6bdb643c7922a1b1eb95940c3ff07",
+      "slot": 0,
+      "frame": 8810,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 41943040,
+        "sha1": "633ac5c2c76498d6914790c222be391bf03dcd76"
+      },
+      "core_version": "0.77-17-g1f27232",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "also_written_not_filed": [
     "home/Documents/Play Data Files/config.xml"
   ],

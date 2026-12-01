@@ -22,6 +22,21 @@
       "sha1": "32cf273890d3ab5ba7f5fc4fc7c256eae9042557"
     }
   },
+  "states": {
+    "Monopoly (USA, Europe) (Rev A).state": {
+      "size": 36585,
+      "sha1": "35ac7a4ce1ad5384af8b1401d46bcc52a626ac79",
+      "slot": 0,
+      "frame": 3952,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 201933,
+        "sha1": "88ce80be80c30e6347bcbed8272cf28d8f7ccdd2"
+      },
+      "core_version": "3.9.27",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }

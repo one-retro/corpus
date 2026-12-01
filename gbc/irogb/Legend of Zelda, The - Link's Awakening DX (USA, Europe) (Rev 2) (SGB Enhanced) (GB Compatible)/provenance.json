@@ -22,6 +22,21 @@
       "sha1": "1b3a1926d0a5d3f50bfa9ee070492dde5fc3ed30"
     }
   },
+  "states": {
+    "Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev 2) (SGB Enhanced) (GB Compatible).state": {
+      "size": 30620,
+      "sha1": "80bb83933a216c52e57c2d83403553cd4fdba582",
+      "slot": 0,
+      "frame": 1200,
+      "format": "RetroArch 1.22.2 save state: RASTATE container (MEM, END), rzip-compressed (savestate_file_compression default), slot 0, no thumbnail (arm64 default); tools/rastate.py",
+      "core_state": {
+        "size": 84877,
+        "sha1": "9c69b2c709c0d34a4888cf900563be9a400a006c"
+      },
+      "core_version": "v1.0.0",
+      "replayed": "the entry's script replayed under retro-run on 2026-11-30; every filed file came out byte-identical, so this is the state its play ended on"
+    }
+  },
   "created": "2026-11-03",
   "note": null
 }
